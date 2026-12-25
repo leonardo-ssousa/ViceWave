@@ -1,0 +1,5018 @@
+[
+  {
+    "id": "emotion",
+    "name": "Emotion 98.3",
+    "tracks": [
+      {
+        "title": "Devil Woman",
+        "artist": "Cliff Richard",
+        "duration_ms": 214575,
+        "trackId": "2oRn0QuaWQ1hragGQ7XZ9s"
+      },
+      {
+        "title": "Drive",
+        "artist": "The Cars",
+        "duration_ms": 234493,
+        "trackId": "3wfujdbamR3Z46F4xav7LM"
+      },
+      {
+        "title": "In the Air Tonight",
+        "artist": "Phil Collins",
+        "duration_ms": 437506,
+        "trackId": "1ab1eyzFZtknjrDPChiX6I"
+      },
+      {
+        "title": "Listen to Your Heart",
+        "artist": "Roxette",
+        "duration_ms": 328093,
+        "trackId": "1WrwmNLeltkG6BuXv2DEWS"
+      },
+      {
+        "title": "But I Think It's a Dream",
+        "artist": "Captain & Tennille",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Overnite",
+        "artist": "Scritti Politti",
+        "duration_ms": 284680,
+        "trackId": "5G9Vy0SF7a0sBYMRFM6lWN"
+      },
+      {
+        "title": "Coming Around Again",
+        "artist": "Carly Simon",
+        "duration_ms": 218493,
+        "trackId": "4YVjOnSTkv0ZVdgI6sS7Wb"
+      },
+      {
+        "title": "I Guess That's Why They Call It the Blues",
+        "artist": "Elton John",
+        "duration_ms": 285333,
+        "trackId": "23l1kVpqMVREiwU1YAlcr4"
+      },
+      {
+        "title": "Against All Odds (Take a Look at Me Now)",
+        "artist": "Phil Collins",
+        "duration_ms": 203200,
+        "trackId": "5a8KbMgG7hkrNvOnw23Qoe"
+      },
+      {
+        "title": "Stop Draggin' My Heart Around",
+        "artist": "Stevie Nicks ft. Tom Petty",
+        "duration_ms": 242773,
+        "trackId": "3N7jSaAgvGc12t9ds3cy0w"
+      },
+      {
+        "title": "When You're in Love with a Beautiful Woman",
+        "artist": "Dr. Hook",
+        "duration_ms": 178826,
+        "trackId": "1UiKUFbCfgbVjwY8W657Pv"
+      },
+      {
+        "title": "Fool (If You Think It's Over)",
+        "artist": "Chris Rea",
+        "duration_ms": 284533,
+        "trackId": "0UHiH4dy1hXULYl8CgNxRV"
+      },
+      {
+        "title": "How Long",
+        "artist": "Ace",
+        "duration_ms": 204226,
+        "trackId": "6Wgst4P9SOnc6WGLtfTb1z"
+      },
+      {
+        "title": "All Out of Love",
+        "artist": "Air Supply",
+        "duration_ms": 243000,
+        "trackId": "7dQC53NiYOY9gKg3Qsu2Bs"
+      },
+      {
+        "title": "The Way It Is",
+        "artist": "Bruce Hornsby & The Range",
+        "duration_ms": 294413,
+        "trackId": "1mGVMXUngb10c24nniP0vN"
+      },
+      {
+        "title": "Hard to Say I'm Sorry",
+        "artist": "Chicago",
+        "duration_ms": 232320,
+        "trackId": "58DXqHKK7TfxUmhCq2ux4E"
+      },
+      {
+        "title": "The Flame",
+        "artist": "Cheap Trick",
+        "duration_ms": 340471,
+        "trackId": "528CAH5pTLq86oZ52fHifA"
+      },
+      {
+        "title": "Lie to Me",
+        "artist": "Chris Isaak",
+        "duration_ms": 253906,
+        "trackId": "2o3eZ4Y0PbtaYgpzIDQWL2"
+      },
+      {
+        "title": "Love Bites",
+        "artist": "Def Leppard",
+        "duration_ms": 346960,
+        "trackId": "4qWizh4UB8BuSypZ3T1zAz"
+      },
+      {
+        "title": "It Keeps You Runnin'",
+        "artist": "The Doobie Brothers",
+        "duration_ms": 257079,
+        "trackId": "5wFdcY9O6cEn1PL6V3AEmu"
+      },
+      {
+        "title": "The Captain of Her Heart",
+        "artist": "Double",
+        "duration_ms": 274616,
+        "trackId": "5EwltLwI9hRLyiTUAjMsQ6"
+      },
+      {
+        "title": "All by Myself",
+        "artist": "Eric Carmen",
+        "duration_ms": 429996,
+        "trackId": "0AQqrtK1pULuwZUXhwaaDz"
+      },
+      {
+        "title": "Kiss You All Over",
+        "artist": "Exile",
+        "duration_ms": 214400,
+        "trackId": "3FGcQkWQlkeB82RdZwlw8V"
+      },
+      {
+        "title": "Dream Weaver",
+        "artist": "Gary Wright",
+        "duration_ms": 256173,
+        "trackId": "74DrA5fFoGSy4xgkZarZtP"
+      },
+      {
+        "title": "Father Figure",
+        "artist": "George Michael",
+        "duration_ms": 340158,
+        "trackId": "1dPDTi85C6Bek1K0EKB51K"
+      },
+      {
+        "title": "Tonight,Tonight,Tonight",
+        "artist": "Genesis",
+        "duration_ms": 268200,
+        "trackId": "5ZNXPYn1GXBgIVpTYlCHEw"
+      },
+      {
+        "title": "Alone",
+        "artist": "Heart",
+        "duration_ms": 218733,
+        "trackId": "54b8qPFqYqIndfdxiLApea"
+      },
+      {
+        "title": "Angel of the Morning",
+        "artist": "Juice Newton",
+        "duration_ms": 250440,
+        "trackId": "11y8GSP2ASv8S9n0FiiDva"
+      },
+      {
+        "title": "Trouble",
+        "artist": "Lindsey Buckingham",
+        "duration_ms": 236533,
+        "trackId": "04ijIUVdT4Qy1SBWFUPROY"
+      },
+      {
+        "title": "On My Own",
+        "artist": "Patti LaBelle & Michael McDonald",
+        "duration_ms": 290840,
+        "trackId": "5HrVgmO1govSOrPUehW1VV"
+      },
+      {
+        "title": "In the Mood",
+        "artist": "Robert Plant",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Stranger in My House",
+        "artist": "Ronnie Milsap",
+        "duration_ms": 253360,
+        "trackId": "3byhGb1jyYOj8uNhA1UXoO"
+      },
+      {
+        "title": "Voices",
+        "artist": "Russ Ballard",
+        "duration_ms": 334760,
+        "trackId": "1E6caAhjKnBEGcO4tgoVJ0"
+      },
+      {
+        "title": "No Regrets",
+        "artist": "The Walker Brothers",
+        "duration_ms": 343066,
+        "trackId": "6hzqAmGSQv3Sb5tY0WB8RA"
+      },
+      {
+        "title": "Baby I Love Your Way / Freebird",
+        "artist": "Will to Power",
+        "duration_ms": 247200,
+        "trackId": "0kzSooCGpuphLwn8iTuO9h"
+      }
+    ],
+    "art": "emotion"
+  },
+  {
+    "id": "flash-fm",
+    "name": "Flash FM",
+    "tracks": [
+      {
+        "title": "Good Ones",
+        "artist": "Charli xcx",
+        "duration_ms": 136614,
+        "trackId": "2grSOc6HNTXQQXNoRKt9UM"
+      },
+      {
+        "title": "Electric Feel",
+        "artist": "MGMT",
+        "duration_ms": 229640,
+        "trackId": "3FtYbEfBqAlGO46NUDQSAt"
+      },
+      {
+        "title": "Midnight Sun (Girls Trip)",
+        "artist": "Zara Larsson & PinkPantheress",
+        "duration_ms": 171736,
+        "trackId": "2FHGYrQEmuWGX24QoQtQ13"
+      },
+      {
+        "title": "Love Sex Magic",
+        "artist": "Ciara ft. Justin Timberlake",
+        "duration_ms": 220426,
+        "trackId": "1BIENruTnjKdB7HD2YIlRr"
+      },
+      {
+        "title": "Spinning Around",
+        "artist": "Kylie Minogue",
+        "duration_ms": 207866,
+        "trackId": "3eXI3pYpiY1nRwhvW0c8Qi"
+      },
+      {
+        "title": "Hold On,We're Going Home",
+        "artist": "Drake ft. Majid Jordan",
+        "duration_ms": 227880,
+        "trackId": "6jdOi5U5LBzQrc4c1VT983"
+      },
+      {
+        "title": "Lazy",
+        "artist": "X-Press 2 ft. David Byrne",
+        "duration_ms": 385293,
+        "trackId": "2KFg8d03gnWcqAPoA7IrGr"
+      },
+      {
+        "title": "Fame Is a Gun",
+        "artist": "Addison Rae",
+        "duration_ms": 183237,
+        "trackId": "7B3BwNecBhKvNwSMOOl7Gk"
+      },
+      {
+        "title": "Gabriela",
+        "artist": "KATSEYE",
+        "duration_ms": 197226,
+        "trackId": "1xOqGUkyxGQRdCvGpvWKmL"
+      },
+      {
+        "title": "Break Free",
+        "artist": "Ariana Grande ft. Zedd",
+        "duration_ms": 214840,
+        "trackId": "12KUFSHFgT0XCoiSlvdQi4"
+      },
+      {
+        "title": "Illegal",
+        "artist": "PinkPantheress",
+        "duration_ms": 149666,
+        "trackId": "1WmBVbFmLt0w6zPP37TeCG"
+      },
+      {
+        "title": "Hot to Go!",
+        "artist": "Chappell Roan",
+        "duration_ms": 184841,
+        "trackId": "4xdBrk0nFZaP54vvZj0yx7"
+      },
+      {
+        "title": "Earthquake",
+        "artist": "JISOO",
+        "duration_ms": 190806,
+        "trackId": "10zywlg5b0gQOC3q1A7ADx"
+      },
+      {
+        "title": "Houdini",
+        "artist": "Dua Lipa",
+        "duration_ms": 185917,
+        "trackId": "6D8y7Bck8h11byRY88Pt2z"
+      },
+      {
+        "title": "Lunch",
+        "artist": "Billie Eilish",
+        "duration_ms": 179586,
+        "trackId": "629DixmZGHc7ILtEntuiWE"
+      },
+      {
+        "title": "Wanderlust",
+        "artist": "The Weeknd",
+        "duration_ms": 306773,
+        "trackId": "6V9TlCdwLeQes4FX5zxz3f"
+      },
+      {
+        "title": "Sweet Spot",
+        "artist": "Justin Bieber & Sexyy Red",
+        "duration_ms": 185213,
+        "trackId": "6AX3i1TluzbvpJpKrY7NoD"
+      },
+      {
+        "title": "Dare",
+        "artist": "Gorillaz",
+        "duration_ms": 213600,
+        "trackId": "5KITn310R8bC3aZeErFo6S"
+      },
+      {
+        "title": "Crush",
+        "artist": "Jennifer Paige",
+        "duration_ms": 200293,
+        "trackId": "7aOGFnnVDivtRO1PrYhx64"
+      },
+      {
+        "title": "Around the World",
+        "artist": "Daft Punk",
+        "duration_ms": 429533,
+        "trackId": "1pKYYY0dkg23sQQXi0Q5zN"
+      },
+      {
+        "title": "Forever More",
+        "artist": "Moloko",
+        "duration_ms": 442333,
+        "trackId": "5up40n9vezjnDSylEPDUTK"
+      },
+      {
+        "title": "Mantra",
+        "artist": "JENNIE",
+        "duration_ms": 136627,
+        "trackId": "2CspwnypzT7rcWI9RfsoSb"
+      },
+      {
+        "title": "Sawadika",
+        "artist": "LISA",
+        "duration_ms": 188531,
+        "trackId": "1VWiDyYTrqQhhmnWANWkFa"
+      },
+      {
+        "title": "Feels",
+        "artist": "Calvin Harris ft. Pharrell Williams,Katy Perry & Big Sean",
+        "duration_ms": 223413,
+        "trackId": "5bcTCxgc7xVfSaMV3RuVke"
+      },
+      {
+        "title": "Give Me All Your Luvin'",
+        "artist": "Madonna ft. Nicki Minaj & M.I.A.",
+        "duration_ms": 202760,
+        "trackId": "51Q6EFkjizQdcNVbdJUY6d"
+      },
+      {
+        "title": "Skrilla",
+        "artist": "Kodak Black",
+        "duration_ms": 216189,
+        "trackId": "5PyhIVD3WFiEQQTG36Tfch"
+      },
+      {
+        "title": "Lost",
+        "artist": "Frank Ocean",
+        "duration_ms": 234093,
+        "trackId": "3GZD6HmiNUhxXYf8Gch723"
+      },
+      {
+        "title": "Sports Car",
+        "artist": "Tate McRae",
+        "duration_ms": 165045,
+        "trackId": "2zOmS55knKWSgScYPTNmGQ"
+      },
+      {
+        "title": "Motivation",
+        "artist": "Kelly Rowland ft. Lil Wayne",
+        "duration_ms": 230560,
+        "trackId": "6rbhWExtuchhpLC5fHnB8n"
+      },
+      {
+        "title": "Someday",
+        "artist": "Mariah Carey",
+        "duration_ms": 245101,
+        "trackId": "6TSM5vkz0WzyZsNAKKYDcw"
+      },
+      {
+        "title": "Mr. Cool",
+        "artist": "Kenya Grace",
+        "duration_ms": 229868,
+        "trackId": "5vRvTccr05SrSnqVvNAmVX"
+      },
+      {
+        "title": "Persuasive",
+        "artist": "Doechii & SZA",
+        "duration_ms": 216707,
+        "trackId": "5MA0iU2dyAFwWUzfyrk2di"
+      },
+      {
+        "title": "Mine O' Mine",
+        "artist": "Aluna & Jayda G",
+        "duration_ms": 193938,
+        "trackId": "5ZPqHW450bjKLNqSBT9YlA"
+      },
+      {
+        "title": "Shine",
+        "artist": "Booty Luv",
+        "duration_ms": 206120,
+        "trackId": "30OWXDnm9WBsvmJdsGpw9O"
+      },
+      {
+        "title": "Prove It to You",
+        "artist": "Brittany Howard",
+        "duration_ms": 200706,
+        "trackId": "4Z7kVvEhQ3jqhskvmcrgfW"
+      },
+      {
+        "title": "No Rain,No Flowers",
+        "artist": "The Black Keys",
+        "duration_ms": 196774,
+        "trackId": "4ns4t9csFyWBMjyHAzwLl0"
+      },
+      {
+        "title": "Sexy Magic",
+        "artist": "CA7RIEL",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Cola",
+        "artist": "CamelPhat & Elderbrook",
+        "duration_ms": 223869,
+        "trackId": "0aL5jEWqfIwNDB3tdzyzH4"
+      },
+      {
+        "title": "Sweet Like Candy",
+        "artist": "Camila Cabello",
+        "duration_ms": 184875,
+        "trackId": "1QusS0DZ2KK8ukxsAoFZPK"
+      },
+      {
+        "title": "Run Away with Me",
+        "artist": "Carly Rae Jepsen",
+        "duration_ms": 251327,
+        "trackId": "3rLLDjCJ9JllYvwUKfd3vW"
+      },
+      {
+        "title": "Oyster",
+        "artist": "Chloe Moriondo",
+        "duration_ms": 180037,
+        "trackId": "1oK8MgS9QKWFLC8VpZ15UB"
+      },
+      {
+        "title": "Adventure of a Lifetime",
+        "artist": "Coldplay",
+        "duration_ms": 263786,
+        "trackId": "69uxyAqqPIsUyTO8txoP2M"
+      },
+      {
+        "title": "Jaded",
+        "artist": "Disclosure",
+        "duration_ms": 274749,
+        "trackId": "6c4T1Dz9hwK5xat7eh3g8o"
+      },
+      {
+        "title": "Go Easy",
+        "artist": "Dua Lipa",
+        "duration_ms": 191500,
+        "trackId": "3SLoSFMLOb9jcMsdgyQnOJ"
+      },
+      {
+        "title": "Cool Kids",
+        "artist": "Echosmith",
+        "duration_ms": 237626,
+        "trackId": "13P5rwmk2EsoFRIz9UCeh9"
+      },
+      {
+        "title": "Be Her",
+        "artist": "Ella Langley",
+        "duration_ms": 217240,
+        "trackId": "05CjWFAcAlY6O9po6Qwakk"
+      },
+      {
+        "title": "Pumped Up Kicks",
+        "artist": "Foster the People",
+        "duration_ms": 239600,
+        "trackId": "7w87IxuO7BDcJ3YUqCyMTT"
+      },
+      {
+        "title": "Only Happy When It Rains",
+        "artist": "Garbage",
+        "duration_ms": 225878,
+        "trackId": "373NEzFomyK25axz4dclaZ"
+      },
+      {
+        "title": "Fastlove,Pt. 1",
+        "artist": "George Michael",
+        "duration_ms": 324666,
+        "trackId": "6SaeXxdt0Id6ZzmX0ZGTQK"
+      },
+      {
+        "title": "Strict Machine",
+        "artist": "Goldfrapp",
+        "duration_ms": 231453,
+        "trackId": "1SyOjtLqqqk2AVLZnRI3bk"
+      },
+      {
+        "title": "What You Waiting For?",
+        "artist": "Gwen Stefani",
+        "duration_ms": 221226,
+        "trackId": "0ny5zITdmyNwyTPVzRGscU"
+      },
+      {
+        "title": "Rich Girl",
+        "artist": "Gwen Stefani ft. Eve",
+        "duration_ms": 236213,
+        "trackId": "2oxtQ84p1j5GmyzmD50Lq0"
+      },
+      {
+        "title": "Rhythm of Love",
+        "artist": "Italove (0)",
+        "duration_ms": 226859,
+        "trackId": "7xiFnb6SSfakoSrKWdG458"
+      },
+      {
+        "title": "Power Trip",
+        "artist": "JENNIE",
+        "duration_ms": 196739,
+        "trackId": "66owIEhGwAjAi2yPmwa2dU"
+      },
+      {
+        "title": "Wild Ones",
+        "artist": "Jessie Murph & Jelly Roll",
+        "duration_ms": 141367,
+        "trackId": "2kE2HFBFkJ0VMw3igxYohz"
+      },
+      {
+        "title": "DVNO",
+        "artist": "Justice",
+        "duration_ms": 236133,
+        "trackId": "7pdDBqpilpdW7c40DpFMW9"
+      },
+      {
+        "title": "Friends",
+        "artist": "Justin Bieber ft. BloodPop",
+        "duration_ms": 189466,
+        "trackId": "1LkqHH1SSJdX49ZHfFO2U8"
+      },
+      {
+        "title": "Tenderoni",
+        "artist": "Kele",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Turn Me On",
+        "artist": "Kevin Lyttle",
+        "duration_ms": 192106,
+        "trackId": "0BBOLOV5JntPL3341swIre"
+      },
+      {
+        "title": "Bulletproof",
+        "artist": "La Roux",
+        "duration_ms": 205733,
+        "trackId": "3kMrazSvILsgcwtidZd1Qd"
+      },
+      {
+        "title": "Crazy for You",
+        "artist": "Lana Del Rey",
+        "duration_ms": 223683,
+        "trackId": "7atOpwxr1aIeRlyGEPNn0C"
+      },
+      {
+        "title": "Green Light",
+        "artist": "Lorde",
+        "duration_ms": 234652,
+        "trackId": "6ie2Bw3xLj2JcGowOlcMhb"
+      },
+      {
+        "title": "Lean On",
+        "artist": "Major Lazer & DJ Snake ft. MØ",
+        "duration_ms": 176561,
+        "trackId": "4UKJUbcuStnnxLeJmVJsSc"
+      },
+      {
+        "title": "Candy",
+        "artist": "Mandy Moore",
+        "duration_ms": 234133,
+        "trackId": "2YhE6xeWN0R9RVwEOG9lR1"
+      },
+      {
+        "title": "Last Thing You Need",
+        "artist": "Morgan Wallen",
+        "duration_ms": 196000,
+        "trackId": "1KVvsmAWUhd3Xyex4IS3DD"
+      },
+      {
+        "title": "Show Me Love",
+        "artist": "Natasha Bedingfield",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Got Your Money",
+        "artist": "Ol' Dirty Bastard ft. Kelis",
+        "duration_ms": 241746,
+        "trackId": "3odt2YjTyl7aeMnOPsGVVf"
+      },
+      {
+        "title": "Good 4 U",
+        "artist": "Olivia Rodrigo",
+        "duration_ms": 178146,
+        "trackId": "4ZtFanR9U6ndgddUvNcjcG"
+      },
+      {
+        "title": "1901",
+        "artist": "Phoenix",
+        "duration_ms": 193106,
+        "trackId": "68hYdj3GepWm2R202KhJT7"
+      },
+      {
+        "title": "So Hot",
+        "artist": "Prospa ft. Halsey",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "TRDWFE",
+        "artist": "Rina Sawayama",
+        "duration_ms": 156830,
+        "trackId": "4XikHdgDDgZT0jDxJXjz9F"
+      },
+      {
+        "title": "Blow My Mind",
+        "artist": "Robyn",
+        "duration_ms": 177500,
+        "trackId": "1VDfq61UbPycYsPnqSdrSH"
+      },
+      {
+        "title": "Show Me Love",
+        "artist": "Robyn",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "All Again",
+        "artist": "Rose Gray",
+        "duration_ms": 239568,
+        "trackId": "4Fv459S7bhBGbDHJhICbUy"
+      },
+      {
+        "title": "People Watching",
+        "artist": "Sam Fender",
+        "duration_ms": 311480,
+        "trackId": "3ZZyUf7WkhfN1JkQZZ00fI"
+      },
+      {
+        "title": "Disparate Youth",
+        "artist": "Santigold",
+        "duration_ms": 284400,
+        "trackId": "6h7IpnPY2C269Gmkz1f9E9"
+      },
+      {
+        "title": "Cheap Thrills",
+        "artist": "Sia",
+        "duration_ms": 211666,
+        "trackId": "27SdWb2rFzO6GWiYDBTD9j"
+      },
+      {
+        "title": "Inner Smile",
+        "artist": "Texas",
+        "duration_ms": 230640,
+        "trackId": "0yvDNlMoafoHNR9M5LIOGJ"
+      },
+      {
+        "title": "That's Not My Name",
+        "artist": "The Ting Tings",
+        "duration_ms": 310573,
+        "trackId": "1i1OuCNhNf7JwrlWlFZFu1"
+      },
+      {
+        "title": "Heat",
+        "artist": "Tove Lo & SG Lewis",
+        "duration_ms": 217529,
+        "trackId": "3Du9k9oZz7DJCMZviju2lD"
+      },
+      {
+        "title": "Blood in Your Eyes",
+        "artist": "Tove Lo",
+        "duration_ms": 161219,
+        "trackId": "606u5IuPr3lDZR5LnzgxxW"
+      },
+      {
+        "title": "Girls",
+        "artist": "TSHA ft. Rose Gray",
+        "duration_ms": 205897,
+        "trackId": "69G7RuNzwx4xdaqxvXtbpb"
+      },
+      {
+        "title": "Lemon",
+        "artist": "U2",
+        "duration_ms": 416533,
+        "trackId": "3GtaFJ4Zx7TEBU8yUXtdOx"
+      },
+      {
+        "title": "DJ Got Us Fallin' in Love",
+        "artist": "Usher ft. Pitbull",
+        "duration_ms": 220800,
+        "trackId": "4356Typ82hUiFAynbLYbPn"
+      },
+      {
+        "title": "Move Your Body",
+        "artist": "Xpansions",
+        "duration_ms": 231840,
+        "trackId": "1VLEbclmTbYS9Rdp1b90Yf"
+      },
+      {
+        "title": "Fast Emotion",
+        "artist": "Zara Larsson",
+        "duration_ms": 173952,
+        "trackId": "68GADd4qLCU16tgCn2W0F5"
+      },
+      {
+        "title": "The Night's Coming",
+        "artist": "Justice ft. DJO",
+        "duration_ms": 258700,
+        "trackId": "5pumvnQKWdPjszw7mj25vY"
+      },
+      {
+        "title": "Flower in a Hurricane",
+        "artist": "Justice ft. Tame Impala,SZA & King Gizzard & the Lizard Wizard",
+        "duration_ms": 224877,
+        "trackId": "4HCOHRCSQelz2GPX8iTamO"
+      },
+      {
+        "title": "My Only Vice",
+        "artist": "Justice ft. The Weeknd",
+        "duration_ms": 299887,
+        "trackId": "2YzJU1k9F9TSXbN9wGzOTl"
+      },
+      {
+        "title": "Unwritten",
+        "artist": "Natasha Bedingfield",
+        "duration_ms": 259333,
+        "trackId": "3U5JVgI2x4rDyHGObzJfNf"
+      }
+    ],
+    "art": "flash_fm"
+  },
+  {
+    "id": "gloriana-blues-radio",
+    "name": "Gloriana Blues Radio",
+    "tracks": [
+      {
+        "title": "Trouble in Mind",
+        "artist": "Ella Fitzgerald",
+        "duration_ms": 214906,
+        "trackId": "32pngFraOqrDQs89J1jhuD"
+      },
+      {
+        "title": "Me and My Chauffeur Blues",
+        "artist": "Memphis Minnie",
+        "duration_ms": 172666,
+        "trackId": "18mHnxYVV4UFtlKOsJfDOH"
+      },
+      {
+        "title": "That's All Right",
+        "artist": "Jimmy Rogers",
+        "duration_ms": 213106,
+        "trackId": "5FVtu1TgSBukxvO7ReAeec"
+      },
+      {
+        "title": "Boogie Chillen'",
+        "artist": "John Lee Hooker",
+        "duration_ms": 190920,
+        "trackId": "4Ra0IrmzAPudI6QMvNF8cg"
+      },
+      {
+        "title": "I Got What It Takes",
+        "artist": "Koko Taylor",
+        "duration_ms": 222866,
+        "trackId": "7eHmvVFIPHGhTx9HMAPlIx"
+      },
+      {
+        "title": "Blue Guitar",
+        "artist": "Earl Hooker",
+        "duration_ms": 159625,
+        "trackId": "302TFw9xPEEwflzVvAA4w6"
+      },
+      {
+        "title": "Yonder Wall",
+        "artist": "Freddie King",
+        "duration_ms": 202266,
+        "trackId": "2vKadnRjDi4F56pHspv9u1"
+      },
+      {
+        "title": "Didn't It Rain",
+        "artist": "Sister Rosetta Tharpe",
+        "duration_ms": 157652,
+        "trackId": "3MxAT7MRx7V0CL3tVtJby1"
+      },
+      {
+        "title": "Ice Pick",
+        "artist": "Albert Collins",
+        "duration_ms": 188840,
+        "trackId": "1dKq88GgzR5cswI1zqzf6X"
+      },
+      {
+        "title": "Chains and Things",
+        "artist": "B.B. King",
+        "duration_ms": 293733,
+        "trackId": "5x7Oxaa9EEIx9nw17CC5yW"
+      },
+      {
+        "title": "Bumble Bee",
+        "artist": "Big Mama Thornton",
+        "duration_ms": 252293,
+        "trackId": "01M7xCTHHJyWVdyN7fCfvd"
+      },
+      {
+        "title": "I'm a Man",
+        "artist": "Bo Diddley",
+        "duration_ms": 164546,
+        "trackId": "760clbeDBWmBsBLbszWuNZ"
+      },
+      {
+        "title": "Stone Crazy",
+        "artist": "Buddy Guy",
+        "duration_ms": 431853,
+        "trackId": "5goa9CsIDXc9G0Df9dL9ft"
+      },
+      {
+        "title": "One Scotch,One Bourbon,One Beer",
+        "artist": "Champion Jack Dupree (0)",
+        "duration_ms": 319533,
+        "trackId": "5uFtgNY5yANkEAwBE9zlDO"
+      },
+      {
+        "title": "Smokestack Lightnin'",
+        "artist": "Howlin' Wolf",
+        "duration_ms": 188400,
+        "trackId": "2HUZVffVPXvqnrml0gXggp"
+      },
+      {
+        "title": "Dimples",
+        "artist": "John Lee Hooker",
+        "duration_ms": 127957,
+        "trackId": "3OyxUMxuQbVxan8dwrYVFG"
+      },
+      {
+        "title": "Feels So Good #1",
+        "artist": "Junior Kimbrough",
+        "duration_ms": 135853,
+        "trackId": "7HQhevzEGXpA3a7kV2o724"
+      },
+      {
+        "title": "Bright Lights,Big City",
+        "artist": "Keith Richards",
+        "duration_ms": 210910,
+        "trackId": "3A9VSHhgR4XuYF60HvVWWr"
+      },
+      {
+        "title": "Back to New Orleans",
+        "artist": "Lightnin' Hopkins",
+        "duration_ms": 200866,
+        "trackId": "6brUmRUO5rLKLAZuJoogoX"
+      },
+      {
+        "title": "Hoodoo Blues",
+        "artist": "Lightnin' Slim",
+        "duration_ms": 245213,
+        "trackId": "1RyYY5MbV639BLWpFQnP2V"
+      },
+      {
+        "title": "Got My Mojo Working",
+        "artist": "Muddy Waters",
+        "duration_ms": 172059,
+        "trackId": "18n0zch7bRo453Iwq98xYf"
+      },
+      {
+        "title": "Baby Scratch My Back",
+        "artist": "Slim Harpo",
+        "duration_ms": 174173,
+        "trackId": "5Ndppazx9SQy5wacxBxmlN"
+      },
+      {
+        "title": "Bring It On Home",
+        "artist": "Sonny Boy Williamson II",
+        "duration_ms": 156866,
+        "trackId": "1aHR9fHIvmcNQ9oOVqQExT"
+      }
+    ],
+    "art": "gloriana_blues"
+  },
+  {
+    "id": "honey-fm",
+    "name": "Honey FM",
+    "tracks": [
+      {
+        "title": "Lady",
+        "artist": "D'Angelo",
+        "duration_ms": 346266,
+        "trackId": "7AjfklMN4WpQYz5FkT4E66"
+      },
+      {
+        "title": "Optimistic",
+        "artist": "Sounds of Blackness",
+        "duration_ms": 318533,
+        "trackId": "7Mb7jOst43wPQELas93ARE"
+      },
+      {
+        "title": "Hey Mr. D.J.",
+        "artist": "Zhané",
+        "duration_ms": 252400,
+        "trackId": "6eB35pgMXdfhz5Z0WjwF1O"
+      },
+      {
+        "title": "Get It On Tonite",
+        "artist": "Montell Jordan",
+        "duration_ms": 276266,
+        "trackId": "3ii5VBrIXJXKEVkjx1IAdP"
+      },
+      {
+        "title": "Buy U a Drank (Shawty Snappin')",
+        "artist": "T-Pain ft. Yung Joc",
+        "duration_ms": 227960,
+        "trackId": "1tkMs9wDPknQ3ZHcKDw1ES"
+      },
+      {
+        "title": "I Adore Mi Amor",
+        "artist": "Color Me Badd",
+        "duration_ms": 289200,
+        "trackId": "05R2lE5g9hnaSmxIrUl3C0"
+      },
+      {
+        "title": "Where the Party At",
+        "artist": "Jagged Edge ft. Nelly",
+        "duration_ms": 204133,
+        "trackId": "3rKTSe4vL6UUQVEdwKxpk5"
+      },
+      {
+        "title": "Locked Up",
+        "artist": "Akon ft. Styles P",
+        "duration_ms": 235066,
+        "trackId": "0YUrjFy4qFKOO5NhM9tYdV"
+      },
+      {
+        "title": "Bad Girl",
+        "artist": "Usher",
+        "duration_ms": 261800,
+        "trackId": "5rPzPAaOUceS8HiAculegz"
+      },
+      {
+        "title": "Too Close",
+        "artist": "Next",
+        "duration_ms": 259440,
+        "trackId": "5IFCyWplye09HytIP80RCF"
+      },
+      {
+        "title": "Feels Good",
+        "artist": "Tony! Toni! Toné!",
+        "duration_ms": 298373,
+        "trackId": "4cRR2gUTOerkUOW5iZpm91"
+      },
+      {
+        "title": "Dance with Me",
+        "artist": "112",
+        "duration_ms": 231800,
+        "trackId": "6uRH1qMz30ZBwwUG0IYE5s"
+      },
+      {
+        "title": "Tell Me",
+        "artist": "Groove Theory",
+        "duration_ms": 236066,
+        "trackId": "2lp8xjq0WTm3HZKHuDEweg"
+      },
+      {
+        "title": "Sweet Love",
+        "artist": "Anita Baker",
+        "duration_ms": 266200,
+        "trackId": "6Ycf7Ch2VlEKlORbz7yfpJ"
+      },
+      {
+        "title": "Solid",
+        "artist": "Ashford & Simpson",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Cyclone",
+        "artist": "Baby Bash ft. T-Pain",
+        "duration_ms": 237680,
+        "trackId": "58a3FttBNLveeYAC983XEs"
+      },
+      {
+        "title": "Whip Appeal",
+        "artist": "Babyface",
+        "duration_ms": 331200,
+        "trackId": "3KwBXx4v79jKrITc0WBw6H"
+      },
+      {
+        "title": "Your Sweetness Is My Weakness",
+        "artist": "Barry White",
+        "duration_ms": 490800,
+        "trackId": "5vzvMmlXXAyF4KGlwiKD0T"
+      },
+      {
+        "title": "The Vampire That Ate Miami",
+        "artist": "Blowfly",
+        "duration_ms": 292573,
+        "trackId": "4bJQ1EfIVSv4NexAdMzGk3"
+      },
+      {
+        "title": "Hit 'Em Up Style (Oops!)",
+        "artist": "Blu Cantrell",
+        "duration_ms": 250706,
+        "trackId": "4zYTZvtcww7OWKie7fxA9E"
+      },
+      {
+        "title": "Humpin' Around",
+        "artist": "Bobby Brown",
+        "duration_ms": 378493,
+        "trackId": "36tOpYpo1omPwIab8ebEkW"
+      },
+      {
+        "title": "Baby",
+        "artist": "Brandy",
+        "duration_ms": 313293,
+        "trackId": "17aVK3oQdgwVG2l0HpP67W"
+      },
+      {
+        "title": "The Boy Is Mine",
+        "artist": "Brandy & Monica",
+        "duration_ms": 294786,
+        "trackId": "6sHsXIJoEN5JpdkGMQDJxt"
+      },
+      {
+        "title": "Pullin' Me Back",
+        "artist": "Chingy ft. Tyrese",
+        "duration_ms": 234133,
+        "trackId": "5hF2LnbkpnXCkksMSeWcxZ"
+      },
+      {
+        "title": "After the Love Has Gone",
+        "artist": "Earth,Wind & Fire",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "I Need a Freak",
+        "artist": "Egyptian Lover",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Love Like This",
+        "artist": "Faith Evans",
+        "duration_ms": 275706,
+        "trackId": "7MQywXGHEev7JmwwIzMcao"
+      },
+      {
+        "title": "Shake You Down",
+        "artist": "Gregory Abbott",
+        "duration_ms": 245413,
+        "trackId": "7wQ9alB79WZb0F5gFLbxSh"
+      },
+      {
+        "title": "Birthday Sex",
+        "artist": "Jeremih",
+        "duration_ms": 226506,
+        "trackId": "16XNk3bVCSHXN1rlwbXtHb"
+      },
+      {
+        "title": "Feenin'",
+        "artist": "Jodeci",
+        "duration_ms": 310800,
+        "trackId": "0IyGPlGWkWZubMgC3qdBWz"
+      },
+      {
+        "title": "Looking for a New Love",
+        "artist": "Jody Watley",
+        "duration_ms": 307840,
+        "trackId": "64M7vSptOdMCuHwYzKuplj"
+      },
+      {
+        "title": "Ride wit U",
+        "artist": "Joe ft. G-Unit",
+        "duration_ms": 251800,
+        "trackId": "6EhWEvgOrOfqMcnuwIkbiL"
+      },
+      {
+        "title": "Twisted",
+        "artist": "Keith Sweat",
+        "duration_ms": 260666,
+        "trackId": "69QIVIjPMnI1ABLBqh9P1b"
+      },
+      {
+        "title": "Intimate Connection",
+        "artist": "Kleeer",
+        "duration_ms": 285960,
+        "trackId": "2F977UPPZeXQdDMJ7JXpIm"
+      },
+      {
+        "title": "Casanova",
+        "artist": "LeVert",
+        "duration_ms": 262373,
+        "trackId": "1O7hDH3rrF8eyLxrpeoOfb"
+      },
+      {
+        "title": "Slow Down",
+        "artist": "Loose Ends",
+        "duration_ms": 303280,
+        "trackId": "0nTwHVx5Hs7gnZeZcZQTrb"
+      },
+      {
+        "title": "Vision of Love",
+        "artist": "Mariah Carey",
+        "duration_ms": 208552,
+        "trackId": "0gLQ6jhJsyYfl7PrD1RZ7X"
+      },
+      {
+        "title": "Get Your Number",
+        "artist": "Mariah Carey ft. Jermaine Dupri",
+        "duration_ms": 195560,
+        "trackId": "3vB07MjaK4RjpBMCdLAKa4"
+      },
+      {
+        "title": "My Life",
+        "artist": "Mary J. Blige",
+        "duration_ms": 257426,
+        "trackId": "7ytES33eLYS9WaZLKqWfYM"
+      },
+      {
+        "title": "Slow Jam",
+        "artist": "Midnight Star",
+        "duration_ms": 257226,
+        "trackId": "10gNMe0FRDenibQpdcq9lD"
+      },
+      {
+        "title": "Handcuffs",
+        "artist": "Parliament",
+        "duration_ms": 243706,
+        "trackId": "4oLj9KbKkLEqemCVvSwVBU"
+      },
+      {
+        "title": "Here We Go Again!",
+        "artist": "Portrait",
+        "duration_ms": 260399,
+        "trackId": "6BDzQttUdcszjA8Fxqo1zQ"
+      },
+      {
+        "title": "On the Hotline",
+        "artist": "Pretty Ricky",
+        "duration_ms": 242586,
+        "trackId": "3bsoEOP4NHEoeVbAAYdbaU"
+      },
+      {
+        "title": "She Blew My Mind (69 Times)",
+        "artist": "Rick James",
+        "duration_ms": 252720,
+        "trackId": "1jr8tKfpxyzeT5n9KgTalS"
+      },
+      {
+        "title": "Love Don't Live Here Anymore",
+        "artist": "Rose Royce",
+        "duration_ms": 238306,
+        "trackId": "3pVsGhUEBZKFtn0n8zjS0H"
+      },
+      {
+        "title": "Freak Me",
+        "artist": "Silk",
+        "duration_ms": 274533,
+        "trackId": "5CdJveJgiGXoGwDFqF6afp"
+      },
+      {
+        "title": "I'm N Luv (Wit a Stripper)",
+        "artist": "T-Pain ft. Mike Jones",
+        "duration_ms": 239413,
+        "trackId": "2QurCbkPO14pjrikPNja0h"
+      },
+      {
+        "title": "Creep",
+        "artist": "TLC",
+        "duration_ms": 268533,
+        "trackId": "1aWV3uY3SIEZVbmv45oFWS"
+      },
+      {
+        "title": "You're Makin' Me High",
+        "artist": "Toni Braxton",
+        "duration_ms": 267440,
+        "trackId": "5bJ796cOnGBzSN5bm4mwMj"
+      },
+      {
+        "title": "Hit the Freeway",
+        "artist": "Toni Braxton ft. Loon",
+        "duration_ms": 228560,
+        "trackId": "183rFHy125HinXrxjTMx0b"
+      },
+      {
+        "title": "Can't You See",
+        "artist": "Total ft. The Notorious B.I.G.",
+        "duration_ms": 281880,
+        "trackId": "0coGyBNQcxxqkOOT2UhT4v"
+      },
+      {
+        "title": "No Letting Go",
+        "artist": "Wayne Wonder",
+        "duration_ms": 202013,
+        "trackId": "5dWfl2PBpKHpBVdz95wxK1"
+      },
+      {
+        "title": "What About Your Friends",
+        "artist": "TLC",
+        "duration_ms": 293600,
+        "trackId": "63PIgPkDf3rswlU4ZWCYAM"
+      }
+    ],
+    "art": "honey_fm"
+  },
+  {
+    "id": "kaleidoscope-fm",
+    "name": "Kaleidoscope FM",
+    "tracks": [
+      {
+        "title": "Herz Aus Glas",
+        "artist": "Marianne Rosenberg",
+        "duration_ms": 264853,
+        "trackId": "0iBTM6KRZNzdBnovf5MnHP"
+      },
+      {
+        "title": "Rokkibaby",
+        "artist": "Rolf Bergström",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Hai capito o no?",
+        "artist": "Ron",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Stupid Girl",
+        "artist": "Trevor M. Simpson & Hi Lo Singers",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Chia Tay Trong Mưa",
+        "artist": "Phương Thanh",
+        "duration_ms": 267870,
+        "trackId": "6dUReDeVdaR3SKsIUmz25t"
+      },
+      {
+        "title": "Say It Right",
+        "artist": "Alim Qasimov & Farghana Qasimova",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Ola Afta Pou Fovamai",
+        "artist": "Alkistis Protopsalti",
+        "duration_ms": 242093,
+        "trackId": "5HgPPjy5Ox3oGObhmuRX2Q"
+      },
+      {
+        "title": "Tvoj Svijet",
+        "artist": "Brazil",
+        "duration_ms": 221855,
+        "trackId": "2AC8keIs9BULEOw72pe1oD"
+      },
+      {
+        "title": "'t Materiaal",
+        "artist": "Don Melody Club",
+        "duration_ms": 251000,
+        "trackId": "0cTxoVGU0fA8nQrOWMjoXA"
+      },
+      {
+        "title": "Al Zman Saib",
+        "artist": "Fadoul",
+        "duration_ms": 232374,
+        "trackId": "3NNbM0IgnkMIEiEQ2dNvU1"
+      },
+      {
+        "title": "Gan Ai Gan Zuo",
+        "artist": "George Lam",
+        "duration_ms": 299040,
+        "trackId": "7IIPSGFMx23VEOljwlx91h"
+      },
+      {
+        "title": "Lola",
+        "artist": "Heinz Rudolf Kunze",
+        "duration_ms": 238520,
+        "trackId": "0arWrIF8UbyS3CFH7NLhOd"
+      },
+      {
+        "title": "Kumbia Dark",
+        "artist": "Kumbia Queers",
+        "duration_ms": 242360,
+        "trackId": "0Bgou6fXqT7G2lkAnTNjPc"
+      },
+      {
+        "title": "Geburt einer Nation",
+        "artist": "Laibach",
+        "duration_ms": 263373,
+        "trackId": "4juiqgP5itU13oOrACPqAT"
+      },
+      {
+        "title": "Sinfonía Agridulce",
+        "artist": "Mexican Institute of Sound",
+        "duration_ms": 251893,
+        "trackId": "6mrw0V6xVSKJQRG2TYBc5u"
+      },
+      {
+        "title": "Danse ta vie",
+        "artist": "Sylvie Vartan",
+        "duration_ms": 237826,
+        "trackId": "4BdWT6sNT0ounJpi8V48uy"
+      },
+      {
+        "title": "Nobel",
+        "artist": "Touré Kunda",
+        "duration_ms": 309066,
+        "trackId": "1Mvio8ySoLlcorNWsBJ5SU"
+      },
+      {
+        "title": "Ies Manziel",
+        "artist": "Wim Damri",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Gloria",
+        "artist": "Mona Carita",
+        "duration_ms": 246066,
+        "trackId": "68Brvp1Vm4TwEFfmXfWdWq"
+      }
+    ],
+    "art": "kaleidoscope"
+  },
+  {
+    "id": "the-chamber",
+    "name": "The Chamber 106.6",
+    "tracks": [
+      {
+        "title": "I",
+        "artist": "Black Sabbath",
+        "duration_ms": 313160,
+        "trackId": "7CAuk3iMezAKo58pvwBGQC"
+      },
+      {
+        "title": "I'm Broken",
+        "artist": "Pantera",
+        "duration_ms": 264800,
+        "trackId": "2M5WTwqnkyz7bW6P1CiD6q"
+      },
+      {
+        "title": "Raining Blood",
+        "artist": "Slayer",
+        "duration_ms": 255186,
+        "trackId": "4fiOTntQKr24p07FvQDHZE"
+      },
+      {
+        "title": "Symphony of Destruction",
+        "artist": "Megadeth",
+        "duration_ms": 246733,
+        "trackId": "51TG9W3y9qyO8BY5RXKgnZ"
+      },
+      {
+        "title": "Master of Puppets",
+        "artist": "Metallica",
+        "duration_ms": 515386,
+        "trackId": "2MuWTIM3b0YEAskbeeFE1i"
+      },
+      {
+        "title": "Blood and Thunder",
+        "artist": "Mastodon",
+        "duration_ms": 228586,
+        "trackId": "3jagGO7eHHuaD53ibehkux"
+      },
+      {
+        "title": "I Am the Law",
+        "artist": "Anthrax",
+        "duration_ms": 354000,
+        "trackId": "5DlKTTcN9LNisy6x4QuWzs"
+      },
+      {
+        "title": "Battery",
+        "artist": "Metallica",
+        "duration_ms": 312360,
+        "trackId": "6UB9mShVLbMm0W4e6vud4C"
+      },
+      {
+        "title": "Seek & Destroy",
+        "artist": "Metallica",
+        "duration_ms": 414720,
+        "trackId": "28WmNsclKsrVmdv3tDmoYU"
+      },
+      {
+        "title": "Territory",
+        "artist": "Sepultura",
+        "duration_ms": 287480,
+        "trackId": "0QRxtcxL31dRAeiUUuENPu"
+      },
+      {
+        "title": "Sugar",
+        "artist": "System of a Down",
+        "duration_ms": 153800,
+        "trackId": "7jDhsoXLKVsKi3fk3s4M4Z"
+      },
+      {
+        "title": "Sober",
+        "artist": "TOOL",
+        "duration_ms": 306853,
+        "trackId": "6DyywdbmTzlmXBzG9ym7Rt"
+      },
+      {
+        "title": "Rotten to the Core",
+        "artist": "Overkill",
+        "duration_ms": 299893,
+        "trackId": "1Q9PriUQSxUiFJi6htXBBK"
+      },
+      {
+        "title": "We Rock",
+        "artist": "Dio",
+        "duration_ms": 273866,
+        "trackId": "6qxi41lmbH35MT29bqlL4k"
+      },
+      {
+        "title": "Bonded by Blood",
+        "artist": "Exodus",
+        "duration_ms": 224066,
+        "trackId": "2riiohLaKgMFlu4RQT1MPV"
+      },
+      {
+        "title": "Hammerhead",
+        "artist": "Flotsam & Jetsam",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "The Trooper",
+        "artist": "Iron Maiden",
+        "duration_ms": 251946,
+        "trackId": "3JlZD0amss9ftlE836VKx5"
+      },
+      {
+        "title": "Freewheel Burning",
+        "artist": "Judas Priest",
+        "duration_ms": 264360,
+        "trackId": "6aQBzaeOIajIPGAMzqa23J"
+      },
+      {
+        "title": "In the End",
+        "artist": "Linkin Park",
+        "duration_ms": 216880,
+        "trackId": "60a0Rd6pjrkxjPbaKzXjfq"
+      },
+      {
+        "title": "Payback",
+        "artist": "Slayer",
+        "duration_ms": 183040,
+        "trackId": "7sDioHUVas4IbmHiFAskl8"
+      },
+      {
+        "title": "Over the Wall",
+        "artist": "Testament",
+        "duration_ms": 246066,
+        "trackId": "5xXeIlEiWIA8xnPa8BkJyj"
+      },
+      {
+        "title": "Countess Bathory",
+        "artist": "Venom",
+        "duration_ms": 228200,
+        "trackId": "0H6XaZ747WgL5PNXnIE9ql"
+      },
+      {
+        "title": "Panorama",
+        "artist": "Voivod",
+        "duration_ms": 193200,
+        "trackId": "6N9OcHN6c6LPQfjlt3PJ1C"
+      },
+      {
+        "title": "Mutual Death Warrant",
+        "artist": "Power Trip",
+        "duration_ms": 227253,
+        "trackId": "6n4qL92ucu2veRX9AcfK80"
+      }
+    ],
+    "art": "the_chamber"
+  },
+  {
+    "id": "back-country-radio",
+    "name": "Back Country Radio",
+    "tracks": [
+      {
+        "title": "Rhinestone Cowboy",
+        "artist": "Glen Campbell",
+        "duration_ms": 194453,
+        "trackId": "0VwTeYNjcl30DyQlt3GPe0"
+      },
+      {
+        "title": "The Fireman",
+        "artist": "George Strait",
+        "duration_ms": 154360,
+        "trackId": "5CwZU4BVFX0dyqG1gKfHHr"
+      },
+      {
+        "title": "Need a Little Time Off for Bad Behavior",
+        "artist": "David Allan Coe",
+        "duration_ms": 180066,
+        "trackId": "2XuG6qXo9WZHn9O2QUxeTM"
+      },
+      {
+        "title": "Don't Come Home A-Drinkin' (With Lovin' On Your Mind)",
+        "artist": "Loretta Lynn",
+        "duration_ms": 126920,
+        "trackId": "1Ch2cPleHoVVXLVRRrGF6o"
+      },
+      {
+        "title": "The Conversation",
+        "artist": "Hank Williams,Jr. & Waylon Jennings",
+        "duration_ms": 232493,
+        "trackId": "7GIBwtwVahJvvpot8g4Z4V"
+      },
+      {
+        "title": "Louisiana Saturday Night",
+        "artist": "Mel McDaniel",
+        "duration_ms": 144186,
+        "trackId": "50PU05RTGva8laKDwxED9Y"
+      },
+      {
+        "title": "Polk Salad Annie",
+        "artist": "Tony Joe White",
+        "duration_ms": 223533,
+        "trackId": "0jtz7Ia3HahOqXWnKad0rn"
+      },
+      {
+        "title": "Walk Softly on This Heart of Mine",
+        "artist": "The Kentucky Headhunters",
+        "duration_ms": 226666,
+        "trackId": "5yma4EpKYJ4r6jXhebUzh2"
+      },
+      {
+        "title": "Let Your Love Flow",
+        "artist": "The Bellamy Brothers",
+        "duration_ms": 196826,
+        "trackId": "064SVQsmWl5EF0zahmzkQk"
+      },
+      {
+        "title": "You Can Have Her",
+        "artist": "George Jones & Johnny Paycheck",
+        "duration_ms": 191933,
+        "trackId": "7EOVhRHqIg2DlPwb1f1Pml"
+      },
+      {
+        "title": "I've Been Down",
+        "artist": "Hank Williams Jr.",
+        "duration_ms": 222866,
+        "trackId": "2Wgg8XEn4DBfbQy0tEIkPi"
+      },
+      {
+        "title": "A Country Boy Can Survive",
+        "artist": "Hank Williams Jr.",
+        "duration_ms": 255000,
+        "trackId": "5jVGZTrDusSvwhRDPmZMSB"
+      },
+      {
+        "title": "When You're Hot,You're Hot",
+        "artist": "Jerry Reed",
+        "duration_ms": 139560,
+        "trackId": "6sykijVtS1m8vxLnkKXrJ5"
+      },
+      {
+        "title": "Is There Any Way (You'd Stay Forever)",
+        "artist": "Jessi Colter",
+        "duration_ms": 168306,
+        "trackId": "4O3FDesF71vPuY3a34l5aD"
+      },
+      {
+        "title": "Pickup Man",
+        "artist": "Joe Diffie",
+        "duration_ms": 216200,
+        "trackId": "60w5eL1G4Or7LlTSrR5r8a"
+      },
+      {
+        "title": "Someone to Give My Love To",
+        "artist": "Johnny Paycheck",
+        "duration_ms": 186320,
+        "trackId": "2Cc2pcZcLpfgHnPMFs4tzh"
+      },
+      {
+        "title": "Stop the World and Let Me Off",
+        "artist": "Merle Haggard",
+        "duration_ms": 200072,
+        "trackId": "3JRk1Mcrgk5odqu3uZSfdy"
+      },
+      {
+        "title": "Last Thing You Need",
+        "artist": "Morgan Wallen (0)",
+        "duration_ms": 196000,
+        "trackId": "1KVvsmAWUhd3Xyex4IS3DD"
+      },
+      {
+        "title": "Tennessee Flat Top Box",
+        "artist": "Rosanne Cash",
+        "duration_ms": 189007,
+        "trackId": "3mvceoVepgscXHh7qhYbEh"
+      },
+      {
+        "title": "Talkin' to Myself Again",
+        "artist": "Tammy Wynette",
+        "duration_ms": 205133,
+        "trackId": "5whNhiIyzbPFz11Vq1kfFj"
+      },
+      {
+        "title": "Waymore's Blues",
+        "artist": "Waylon Jennings",
+        "duration_ms": 160346,
+        "trackId": "5LDu7vZQ2umxl4T9etcHrj"
+      },
+      {
+        "title": "Gold Dust Woman",
+        "artist": "Waylon Jennings",
+        "duration_ms": 245885,
+        "trackId": "2ektNTZPN9KgOLt1CwnWxY"
+      },
+      {
+        "title": "Just to Satisfy You",
+        "artist": "Waylon Jennings & Willie Nelson",
+        "duration_ms": 169600,
+        "trackId": "7dwgvrv1SrryEYG2MMNuXN"
+      },
+      {
+        "title": "Thanks to the Cathouse (I'm in the Doghouse with You)",
+        "artist": "Waylon Jennings",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Love Is Alive",
+        "artist": "The Judds",
+        "duration_ms": 236973,
+        "trackId": "2cD3pqgT9Yn4GUcGflMYdk"
+      }
+    ],
+    "art": "back_country"
+  },
+  {
+    "id": "dirty-south-classics",
+    "name": "Dirty South Classics",
+    "tracks": [
+      {
+        "title": "Like A Pimp",
+        "artist": "David Banner ft. Lil' Flip",
+        "duration_ms": 254706,
+        "trackId": "0DW5anNzTO7h0OlKqFsVQ6"
+      },
+      {
+        "title": "Who Dat",
+        "artist": "JT Money ft. Solé",
+        "duration_ms": 231800,
+        "trackId": "2rbb3lOMI71NIMbJCS1wQQ"
+      },
+      {
+        "title": "Born N Raised",
+        "artist": "DJ Khaled ft. Trick Daddy,Rick Ross & Pitbull",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Slow Motion",
+        "artist": "Juvenile ft. Soulja Slim",
+        "duration_ms": 248200,
+        "trackId": "6ihObRBTB8xdSH2mlERtOX"
+      },
+      {
+        "title": "Freek-a-Leek",
+        "artist": "Petey Pablo",
+        "duration_ms": 235186,
+        "trackId": "4UNhyW0R7qylxrF6Z0q2Tb"
+      },
+      {
+        "title": "I'm a Thug",
+        "artist": "Trick Daddy",
+        "duration_ms": 254400,
+        "trackId": "6j2aNuhJJUnRj6UHcvn5PI"
+      },
+      {
+        "title": "Shorty Wanna Ride",
+        "artist": "Young Buck",
+        "duration_ms": 261320,
+        "trackId": "6Y9kdB2O0h9gq9y2vclsWT"
+      },
+      {
+        "title": "Hard Out Here for a Pimp",
+        "artist": "Three 6 Mafia",
+        "duration_ms": 169186,
+        "trackId": "17ZCxegdCt1y0reBkHVmMB"
+      },
+      {
+        "title": "A Milli",
+        "artist": "Lil Wayne",
+        "duration_ms": 221840,
+        "trackId": "3uqinR4FCjLv28bkrTdNX5"
+      },
+      {
+        "title": "Holidae In",
+        "artist": "Chingy ft. Ludacris & Snoop Dogg",
+        "duration_ms": 314400,
+        "trackId": "0FmCLEHfINGqwlyzvklNqy"
+      },
+      {
+        "title": "Da Baddest Bitch",
+        "artist": "Trina",
+        "duration_ms": 195293,
+        "trackId": "1rBittbf1aWwzeW28dI7Lv"
+      },
+      {
+        "title": "Pop Bottles",
+        "artist": "Birdman ft. Lil Wayne",
+        "duration_ms": 271856,
+        "trackId": "3o2c1G2t7B18l3m3qcM0xt"
+      },
+      {
+        "title": "Player's Ball",
+        "artist": "OutKast",
+        "duration_ms": 261266,
+        "trackId": "1RXEb6UTxJ05RffnAWfUOE"
+      },
+      {
+        "title": "Still Ballin'",
+        "artist": "2Pac ft. Trick Daddy",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Dey Know",
+        "artist": "Shawty Lo",
+        "duration_ms": 195826,
+        "trackId": "5pYALwLqMeP8sTabuR5PPi"
+      },
+      {
+        "title": "Bitch I'm Me",
+        "artist": "Brisco",
+        "duration_ms": 156186,
+        "trackId": "4AXB17i3ddORMfRq2vJPSN"
+      },
+      {
+        "title": "White Tee",
+        "artist": "Dem Franchize Boyz",
+        "duration_ms": 278866,
+        "trackId": "7xl8xYOCSc6Ukg6YFwi2zx"
+      },
+      {
+        "title": "No Lie",
+        "artist": "2 Chainz ft. Drake",
+        "duration_ms": 237826,
+        "trackId": "4Ox97hNeJSWFCZ8vp76vog"
+      },
+      {
+        "title": "Bling Bling",
+        "artist": "B.G. ft. Hot Boys & Big Tymers",
+        "duration_ms": 312960,
+        "trackId": "5q186AzhWeOEoFnApajHgR"
+      },
+      {
+        "title": "#1 Stunna",
+        "artist": "Big Tymers ft. Juvenile & Lil Wayne",
+        "duration_ms": 281960,
+        "trackId": "7kBdenpTmgWfAz9clmBcok"
+      },
+      {
+        "title": "Choppa Style",
+        "artist": "Choppa ft. Master P",
+        "duration_ms": 223583,
+        "trackId": "50fr7aJFdGsPgA66bxfRPG"
+      },
+      {
+        "title": "Knuck If You Buck",
+        "artist": "Crime Mob ft. Lil Scrappy",
+        "duration_ms": 205146,
+        "trackId": "4Ad37DDr49VYx5gu0f2Rb4"
+      },
+      {
+        "title": "Step in the Arena",
+        "artist": "Gang Starr",
+        "duration_ms": 217360,
+        "trackId": "7ktOcCYTypSCkMoYppOyTe"
+      },
+      {
+        "title": "Where Dem Dollas At?",
+        "artist": "Gangsta Boo ft. DJ Paul & Juicy J",
+        "duration_ms": 269066,
+        "trackId": "7foHBs2UUa9YX4UWQlOfiC"
+      },
+      {
+        "title": "Damn It Feels Good to Be a Gangsta",
+        "artist": "Geto Boys",
+        "duration_ms": 310600,
+        "trackId": "6yT2ASWIfmPAAiIe6YhIRC"
+      },
+      {
+        "title": "Helluva Life",
+        "artist": "Gorilla Zoe ft. Gucci Mane & OJ da Juiceman",
+        "duration_ms": 204346,
+        "trackId": "3lsHxY1e0RwRDNZzHNIIql"
+      },
+      {
+        "title": "Lemonade",
+        "artist": "Gucci Mane",
+        "duration_ms": 246013,
+        "trackId": "0hmQY8NW6hNQWfkvZsa1e9"
+      },
+      {
+        "title": "Freaky Gurl",
+        "artist": "Gucci Mane",
+        "duration_ms": 239191,
+        "trackId": "25NDdQArkJni9i2zSUlYKj"
+      },
+      {
+        "title": "Big Pimpin'",
+        "artist": "Jay-Z ft. UGK",
+        "duration_ms": 283066,
+        "trackId": "39lMIe4qlccsam5GRY4NRn"
+      },
+      {
+        "title": "Seen It All",
+        "artist": "Jeezy ft. Jay-Z",
+        "duration_ms": 207533,
+        "trackId": "0jkeRqlWciqKxU3iHQfdWj"
+      },
+      {
+        "title": "Skrilla",
+        "artist": "Kodak Black",
+        "duration_ms": 216189,
+        "trackId": "5PyhIVD3WFiEQQTG36Tfch"
+      },
+      {
+        "title": "What U Gon' Do",
+        "artist": "Lil Jon ft. Lil Scrappy",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Back Then",
+        "artist": "Mike Jones",
+        "duration_ms": 244186,
+        "trackId": "5krOROgmf8adn3SJzeKLZy"
+      },
+      {
+        "title": "Hustlin'",
+        "artist": "Rick Ross",
+        "duration_ms": 254093,
+        "trackId": "3hQCHzkE5oSA3F1xM8bpcM"
+      },
+      {
+        "title": "Push It",
+        "artist": "Rick Ross",
+        "duration_ms": 208600,
+        "trackId": "39SQnz9u6zd91nZdaPmmJK"
+      },
+      {
+        "title": "Side 2 Side",
+        "artist": "Three 6 Mafia",
+        "duration_ms": 218400,
+        "trackId": "1GkVc70dOVg9Ihon17Wm4A"
+      },
+      {
+        "title": "Rubber Band Man",
+        "artist": "T.I.",
+        "duration_ms": 347506,
+        "trackId": "5Rkbnhwkb6oiqq1HQcXirN"
+      },
+      {
+        "title": "What's Happenin!",
+        "artist": "Ying Yang Twins ft. Trick Daddy",
+        "duration_ms": 259733,
+        "trackId": "5Sw4NiI7SniktcUwPweTvs"
+      },
+      {
+        "title": "It's Goin' Down",
+        "artist": "Yung Joc",
+        "duration_ms": 241560,
+        "trackId": "2zaNZhTfCmqn8YSeQyNS73"
+      }
+    ],
+    "art": "dirty_south_classics"
+  },
+  {
+    "id": "cocoteo-fm",
+    "name": "Cocoteo FM",
+    "tracks": [
+      {
+        "title": "Girl",
+        "artist": "Myke Towers",
+        "duration_ms": 186426,
+        "trackId": "43NqTeL8pgBxKHPMiJKUP5"
+      },
+      {
+        "title": "EoO",
+        "artist": "Bad Bunny",
+        "duration_ms": 204768,
+        "trackId": "6J5kc12BW5HuP3d7C3vvx8"
+      },
+      {
+        "title": "Si Es Trucho Es Trucho (Remix)",
+        "artist": "Axel Rulay ft. Farruko & El Alfa",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Canalla",
+        "artist": "Romeo Santos & El Chaval de la Bachata",
+        "duration_ms": 226681,
+        "trackId": "4XEXrp37kZXpQTB2r5vWbS"
+      },
+      {
+        "title": "Ni Le Cabe",
+        "artist": "Young Miko",
+        "duration_ms": 190413,
+        "trackId": "6BMO15AObPwSeUzxtF2fep"
+      },
+      {
+        "title": "Amanece",
+        "artist": "Anuel AA & Haze",
+        "duration_ms": 190004,
+        "trackId": "1LiN0Z98FkR1t0m8KmLcAH"
+      },
+      {
+        "title": "Otra Noche en Miami",
+        "artist": "Bad Bunny",
+        "duration_ms": 233128,
+        "trackId": "4vCAzANUWDE24URV6wQ4ra"
+      },
+      {
+        "title": "Se Me Nota (Agárrame)",
+        "artist": "Chimbala & Omega",
+        "duration_ms": 176053,
+        "trackId": "1kF14AjeGDWSBy8WOhLLCA"
+      },
+      {
+        "title": "Intocable",
+        "artist": "Don Omar",
+        "duration_ms": 166720,
+        "trackId": "5IRgWZTInHCWD4o6jlSJ5r"
+      },
+      {
+        "title": "Suzuki",
+        "artist": "Fuerza Regida",
+        "duration_ms": 113561,
+        "trackId": "4DuL1odbViQNnk9o1nol5J"
+      },
+      {
+        "title": "Macacoa 2000",
+        "artist": "Rauw Alejandro",
+        "duration_ms": 173881,
+        "trackId": "2oOtzWzQrHPmvtMAzoms7Q"
+      },
+      {
+        "title": "Mojabi Ghost",
+        "artist": "Tainy & Bad Bunny",
+        "duration_ms": 232131,
+        "trackId": "46YjJXVXWHlQ21odKktg5e"
+      },
+      {
+        "title": "Suave (Blass Remix)",
+        "artist": "Calle 13",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Mariposas en el Estómago",
+        "artist": "Rainao & El Laberinto del Coco",
+        "duration_ms": 220407,
+        "trackId": "5tn1VPSdS9fHnvX58JjBIT"
+      },
+      {
+        "title": "Sandunguea",
+        "artist": "Arca",
+        "duration_ms": 162793,
+        "trackId": "1Q8z154tjq6WMJALCOM7gE"
+      },
+      {
+        "title": "Malvada",
+        "artist": "Bb Trickz",
+        "duration_ms": 116952,
+        "trackId": "5OrDDAGeGbUl6DBvdKMNYH"
+      },
+      {
+        "title": "Dumbai",
+        "artist": "CA7RIEL & Paco Amoroso",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "La Mamá de la Mamá",
+        "artist": "El Alfa ft. CJ,Chael Produciendo & El Cherry Scom",
+        "duration_ms": 219000,
+        "trackId": "4zTSSrtsaVVjT3RZKQ1Gqn"
+      },
+      {
+        "title": "Nuestra Canción",
+        "artist": "Elvis Crespo",
+        "duration_ms": 208640,
+        "trackId": "16LDbpqgCtvEZDQ5wfOWrj"
+      },
+      {
+        "title": "Pepas",
+        "artist": "Farruko",
+        "duration_ms": 287120,
+        "trackId": "5fwSHlTEWpluwOM0Sxnh5k"
+      },
+      {
+        "title": "Chorrito Pa Las Ánimas",
+        "artist": "Feid",
+        "duration_ms": 168133,
+        "trackId": "0CYTGMBYkwUxrj1MWDLrC5"
+      },
+      {
+        "title": "X",
+        "artist": "Jhayco",
+        "duration_ms": 191314,
+        "trackId": "2jxAeWwgNBd4XgYPn1POoX"
+      },
+      {
+        "title": "Besito",
+        "artist": "Judeline",
+        "duration_ms": 179720,
+        "trackId": "389oMzXEijK20cCw6pFfYl"
+      },
+      {
+        "title": "Lárgate",
+        "artist": "Kali Uchis & Helado Negro",
+        "duration_ms": 200571,
+        "trackId": "3g9MD1bGGHDCCB1CbWBhTM"
+      },
+      {
+        "title": "El Makinón",
+        "artist": "Karol G & Mariah Angeliq",
+        "duration_ms": 209160,
+        "trackId": "2FSGUA0gFgGeQdprjtGM2M"
+      },
+      {
+        "title": "Hecho para Ti",
+        "artist": "Latin Mafia & Omar Apollo",
+        "duration_ms": 152734,
+        "trackId": "712KzUVmtBeFXgJhbMJY5o"
+      },
+      {
+        "title": "La Pari",
+        "artist": "MJ Nebreda",
+        "duration_ms": 167423,
+        "trackId": "6vnVXlyLIL9bTYxljnbZ4K"
+      },
+      {
+        "title": "Candy",
+        "artist": "Rosalía",
+        "duration_ms": 193488,
+        "trackId": "70AYiGbc4mWZGEqiipBBDb"
+      },
+      {
+        "title": "Sin Dormir",
+        "artist": "Slow Jamz",
+        "duration_ms": 210461,
+        "trackId": "3CdiWgmJII70UJDMAOgcyz"
+      },
+      {
+        "title": "CELOS",
+        "artist": "Tokischa & Bulin 47",
+        "duration_ms": 165624,
+        "trackId": "2QcaHpuw9wNCku4Wi5tVTb"
+      }
+    ],
+    "art": "cocoteo_fm"
+  },
+  {
+    "id": "afrobank-fm",
+    "name": "AfroBank FM",
+    "tracks": [
+      {
+        "title": "Joha",
+        "artist": "Asake",
+        "duration_ms": 148000,
+        "trackId": "5UwxpuGHkwiojKDaPC5ZNu"
+      },
+      {
+        "title": "Gye Wani",
+        "artist": "Pat Thomas ft. Ebo Taylor",
+        "duration_ms": 323969,
+        "trackId": "3hYdfBRJfBovLYazrOafoU"
+      },
+      {
+        "title": "Shay'sana",
+        "artist": "DJ Lag & Robot Boii ft. Kamo Mphela",
+        "duration_ms": 208318,
+        "trackId": "5RowpzAMP5LGfXRQhBdMFv"
+      },
+      {
+        "title": "No Discrimination",
+        "artist": "Tony Allen & The Afro Messengers",
+        "duration_ms": 499240,
+        "trackId": "5vdgZh5SqpxLmyPJsRwT7T"
+      },
+      {
+        "title": "Assanssan",
+        "artist": "Alafia",
+        "duration_ms": 342478,
+        "trackId": "5JfvXFNABme6onXGTavmbk"
+      },
+      {
+        "title": "Wadibusa",
+        "artist": "Uncle Waffles ft. Royal MusiQ,OHP Sage & Pcee",
+        "duration_ms": 285034,
+        "trackId": "4AWW74UqPDyH7V7S4qtmQx"
+      },
+      {
+        "title": "Run No More",
+        "artist": "Hugh Masekela",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Goro City",
+        "artist": "Manu Dibango",
+        "duration_ms": 514000,
+        "trackId": "0tY0DSIGsYHHKHFbQ0ZJwS"
+      },
+      {
+        "title": "Accuse",
+        "artist": "Alaska",
+        "duration_ms": 376800,
+        "trackId": "3eGtq5RPLXV9XsV51yod6u"
+      },
+      {
+        "title": "Sex Bills Bass Thrills",
+        "artist": "Ayra Starr",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Government",
+        "artist": "Balcony Mix Africa ft. Lady Du,Focalistic,Major League DJz,LuuDadeejay & Aunty Gelato",
+        "duration_ms": 332098,
+        "trackId": "6GIS7ZcmRF994mnU0Fgi2O"
+      },
+      {
+        "title": "Bigger",
+        "artist": "Burna Boy",
+        "duration_ms": 169262,
+        "trackId": "0wK8ZH0T9lvGiM3AaQDoah"
+      },
+      {
+        "title": "Giza",
+        "artist": "Burna Boy ft. Seyi Vibez",
+        "duration_ms": 179485,
+        "trackId": "1JqxgXNhqWpFss7nZzlwOz"
+      },
+      {
+        "title": "Isaka (6am)",
+        "artist": "Ciza,Jazzworx & Thukuthela",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Oe Batla Kae",
+        "artist": "De Mogul SA ft. Ms Mo & Makhensa",
+        "duration_ms": 388000,
+        "trackId": "0zaXGuUpwhbhvjBTvk0jFD"
+      },
+      {
+        "title": "Milandhu Bhe (Dr Moruti Remix)",
+        "artist": "Eric Kobane (Penny Penny)",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Kakalika",
+        "artist": "Dopenation",
+        "duration_ms": 181581,
+        "trackId": "1p5F0slR5AF49EDX5o125x"
+      },
+      {
+        "title": "From London to Lagos (Bayaka Remix)",
+        "artist": "Eparapo,Dele Sosimi & Bayaka",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "YAWA",
+        "artist": "Fireboy DML",
+        "duration_ms": 180000,
+        "trackId": "3x11dxRSmvNxq46e5IhNCO"
+      },
+      {
+        "title": "Keep On Dancing",
+        "artist": "Kiki Gyan",
+        "duration_ms": 390293,
+        "trackId": "5PlvqfNqEeYkfUUVbuJNF6"
+      },
+      {
+        "title": "HOW FAR",
+        "artist": "NO11 & Ajay Bobo ft. Monochrome",
+        "duration_ms": 163327,
+        "trackId": "0LtlZUDZ016cvT9Dp7J21j"
+      },
+      {
+        "title": "Tomorrow",
+        "artist": "Ntombi Ndaba",
+        "duration_ms": 274026,
+        "trackId": "0TvTlguvpXe3h3RCiekArA"
+      },
+      {
+        "title": "Burning Jungle",
+        "artist": "Ofege",
+        "duration_ms": 201143,
+        "trackId": "56AE1Xk5nLXNd2S2kMQoo6"
+      },
+      {
+        "title": "Holy Ghost",
+        "artist": "Omah Lay",
+        "duration_ms": 186153,
+        "trackId": "0zVk3uuV9UhxAt48F3OL12"
+      },
+      {
+        "title": "Disco Hi-Life",
+        "artist": "Orlando Julius",
+        "duration_ms": 535000,
+        "trackId": "7LRRSTX1m4CzW8MXnfoxa0"
+      },
+      {
+        "title": "Sarama",
+        "artist": "Oumou Sangaré",
+        "duration_ms": 218706,
+        "trackId": "0YLdjia2pEIPBdz3lEoM3a"
+      },
+      {
+        "title": "Do I (Remix)",
+        "artist": "Phyno & Burna Boy",
+        "duration_ms": 138160,
+        "trackId": "5bzGTHcgxBVPuRNW5Yx1SX"
+      },
+      {
+        "title": "Bi Magni",
+        "artist": "Souley Kanté",
+        "duration_ms": 323186,
+        "trackId": "4a6MI1fN42fwoyFVWRxrBM"
+      },
+      {
+        "title": "Fantastic Man",
+        "artist": "William Onyeabor",
+        "duration_ms": 386160,
+        "trackId": "1ETZhP9orTkDclKEyt0xqm"
+      },
+      {
+        "title": "Black Pepper",
+        "artist": "Yoruba Singers",
+        "duration_ms": 321000,
+        "trackId": "0qx1SfJic7CPKXqscCwC7Q"
+      },
+      {
+        "title": "Guap Up",
+        "artist": "Zaylevelten",
+        "duration_ms": 112000,
+        "trackId": "7ioZ1rjKynldZlKl1vwH4p"
+      }
+    ],
+    "art": "afrobank_fm"
+  },
+  {
+    "id": "v-rock",
+    "name": "V-Rock",
+    "tracks": [
+      {
+        "title": "For What It's Worth",
+        "artist": "Stevie Nicks",
+        "duration_ms": 272093,
+        "trackId": "5z5QuOemdCqdUSRqgmXTC6"
+      },
+      {
+        "title": "Go Insane",
+        "artist": "Lindsey Buckingham",
+        "duration_ms": 185333,
+        "trackId": "143sH2crBs4fUQyRr8pjUm"
+      },
+      {
+        "title": "Runaway",
+        "artist": "Bon Jovi",
+        "duration_ms": 230666,
+        "trackId": "0X1sqQ652p1sceKM2nJlIJ"
+      },
+      {
+        "title": "Emotional Rescue",
+        "artist": "The Rolling Stones",
+        "duration_ms": 339640,
+        "trackId": "7hM7Csj4aLKIkSGaYYeqNG"
+      },
+      {
+        "title": "I Want a New Drug",
+        "artist": "Huey Lewis and the News",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Panama",
+        "artist": "Van Halen",
+        "duration_ms": 212640,
+        "trackId": "42Lq6GBO5KUSNeSgJsOoke"
+      },
+      {
+        "title": "Nothin' but a Good Time",
+        "artist": "Poison",
+        "duration_ms": 223406,
+        "trackId": "6G09JrmKdDAe29eSH8ZQmR"
+      },
+      {
+        "title": "Cocaine",
+        "artist": "Eric Clapton",
+        "duration_ms": 221640,
+        "trackId": "2udGjDmpK1dH9VGyw7nrei"
+      },
+      {
+        "title": "Jump into the Fire",
+        "artist": "Harry Nilsson",
+        "duration_ms": 420392,
+        "trackId": "3hgHrfMdtnLtH54HYTdNHF"
+      },
+      {
+        "title": "Bargain",
+        "artist": "The Who",
+        "duration_ms": 333586,
+        "trackId": "4Vtl42qX97JBj68TKifBHR"
+      },
+      {
+        "title": "Take Me Home Tonight",
+        "artist": "Eddie Money",
+        "duration_ms": 211160,
+        "trackId": "7b4yGtR0rujvLi5EBfKKJ2"
+      },
+      {
+        "title": "Jack & Diane",
+        "artist": "John Mellencamp",
+        "duration_ms": 254493,
+        "trackId": "43btz2xjMKpcmjkuRsvxyg"
+      },
+      {
+        "title": "Dr. Feelgood",
+        "artist": "Mötley Crüe",
+        "duration_ms": 289920,
+        "trackId": "5dnwXK73BDZ0H2L06ZrKcE"
+      },
+      {
+        "title": "Let My Love Open the Door",
+        "artist": "Pete Townshend",
+        "duration_ms": 164653,
+        "trackId": "0otlwsD3mSogk7VJCTp6Kg"
+      },
+      {
+        "title": "Lovin' Every Minute of It",
+        "artist": "Loverboy",
+        "duration_ms": 213293,
+        "trackId": "1N9KAY1WftAtnTqbf8ULKZ"
+      },
+      {
+        "title": "Sure Know Something",
+        "artist": "KISS",
+        "duration_ms": 241506,
+        "trackId": "1HBDWCrQVjrALiOA5rILnE"
+      },
+      {
+        "title": "Rockin' into the Night",
+        "artist": "38 Special",
+        "duration_ms": 241226,
+        "trackId": "1rWqtf1rOYiPEb9puv2bYd"
+      },
+      {
+        "title": "Sin City",
+        "artist": "AC/DC",
+        "duration_ms": 285344,
+        "trackId": "3UQQ7g6J8fiMB7oldQzBoq"
+      },
+      {
+        "title": "Livin' on the Edge",
+        "artist": "Aerosmith",
+        "duration_ms": 381400,
+        "trackId": "6OZAcgTPxmjUTuiatU0Viq"
+      },
+      {
+        "title": "Roller",
+        "artist": "April Wine",
+        "duration_ms": 308778,
+        "trackId": "3IgYJtwRkejW7mhAINRaay"
+      },
+      {
+        "title": "Rock 'n' Roll Fantasy",
+        "artist": "Bad Company",
+        "duration_ms": 276050,
+        "trackId": "12hxuNXCs2gE7lOuvJwSkr"
+      },
+      {
+        "title": "Everybody Wants You",
+        "artist": "Billy Squier",
+        "duration_ms": 226733,
+        "trackId": "1BUTAQyk9QsdvRDghyMTC9"
+      },
+      {
+        "title": "Shooting Shark",
+        "artist": "Blue Öyster Cult",
+        "duration_ms": 430169,
+        "trackId": "2hIPXxsglGrqR1O7j4zt9H"
+      },
+      {
+        "title": "Shakedown",
+        "artist": "Bob Seger",
+        "duration_ms": 241946,
+        "trackId": "303oOLP2Jf6M4rke52qItM"
+      },
+      {
+        "title": "Ride Like the Wind",
+        "artist": "Christopher Cross",
+        "duration_ms": 275506,
+        "trackId": "7gUMShP1l20tC0xf17Zplk"
+      },
+      {
+        "title": "Rock the Casbah",
+        "artist": "The Clash",
+        "duration_ms": 220746,
+        "trackId": "216tRx9zfuKKILYJt3t1fi"
+      },
+      {
+        "title": "Just Like Paradise",
+        "artist": "David Lee Roth",
+        "duration_ms": 243280,
+        "trackId": "5ZY7Gug850kv4heJcWZGHM"
+      },
+      {
+        "title": "Pour Some Sugar on Me",
+        "artist": "Def Leppard",
+        "duration_ms": 267306,
+        "trackId": "1aZLIbKEdsyqxyD6iNcrbA"
+      },
+      {
+        "title": "Comin' Under Fire",
+        "artist": "Def Leppard",
+        "duration_ms": 254501,
+        "trackId": "3uzikCqfwbnNJ8JhtcJTVP"
+      },
+      {
+        "title": "Money for Nothing",
+        "artist": "Dire Straits",
+        "duration_ms": 504200,
+        "trackId": "01Txvu3dNthhldq8oR0Pae"
+      },
+      {
+        "title": "Takin' It to the Streets",
+        "artist": "The Doobie Brothers",
+        "duration_ms": 231600,
+        "trackId": "1WDgdCoNSN0fosaTaLGXKU"
+      },
+      {
+        "title": "Bad Love",
+        "artist": "Eric Clapton",
+        "duration_ms": 308746,
+        "trackId": "185dxn5sEgOnBX5iwCDHkp"
+      },
+      {
+        "title": "Big Love",
+        "artist": "Fleetwood Mac",
+        "duration_ms": 218840,
+        "trackId": "1cWilR7SC3qyfl6emCvYf0"
+      },
+      {
+        "title": "Urgent",
+        "artist": "Foreigner",
+        "duration_ms": 271200,
+        "trackId": "08onVqQ8YicJ98Ycm1qoLf"
+      },
+      {
+        "title": "Right Down the Line",
+        "artist": "Gerry Rafferty",
+        "duration_ms": 267773,
+        "trackId": "2Xb6wJYGi0QXwURw5WWvI5"
+      },
+      {
+        "title": "Black Cars",
+        "artist": "Gino Vannelli",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Had a Dad",
+        "artist": "Jane's Addiction",
+        "duration_ms": 225240,
+        "trackId": "3HVS01vPf5NMGS7ACAyEXv"
+      },
+      {
+        "title": "Thunder Island",
+        "artist": "Jay Ferguson",
+        "duration_ms": 240693,
+        "trackId": "3FkQN4NyCFlfn7fWzBkWCj"
+      },
+      {
+        "title": "Find Your Way Back",
+        "artist": "Jefferson Starship",
+        "duration_ms": 255466,
+        "trackId": "1QlHzR2Nl7gJlb4n3OrtrV"
+      },
+      {
+        "title": "Naughty Naughty",
+        "artist": "John Parr",
+        "duration_ms": 261720,
+        "trackId": "7dyaRJOrRnfobcE5jxZgZz"
+      },
+      {
+        "title": "Heart to Heart",
+        "artist": "Kenny Loggins",
+        "duration_ms": 322333,
+        "trackId": "2KaA0Tgl3RmQLzcvLEtzLH"
+      },
+      {
+        "title": "Living on a Thin Line",
+        "artist": "The Kinks",
+        "duration_ms": 252641,
+        "trackId": "6Z9HVIvwKMEB1UoECSySdv"
+      },
+      {
+        "title": "I Gotta Try",
+        "artist": "Michael McDonald",
+        "duration_ms": 235333,
+        "trackId": "0qnfAVtzFPY0pOGYpTkZeY"
+      },
+      {
+        "title": "Driven to Tears",
+        "artist": "The Police",
+        "duration_ms": 200533,
+        "trackId": "3ixzqclumr9K5ZY8xcdo0O"
+      },
+      {
+        "title": "Hammer to Fall",
+        "artist": "Queen",
+        "duration_ms": 220105,
+        "trackId": "1OuuQNfGJ0KwD4KUJ7tuzj"
+      },
+      {
+        "title": "Lunatic Fringe",
+        "artist": "Red Rider",
+        "duration_ms": 263066,
+        "trackId": "4rAnSE0E0f33unxXsQa5Fr"
+      },
+      {
+        "title": "Take It on the Run",
+        "artist": "REO Speedwagon",
+        "duration_ms": 239680,
+        "trackId": "5gys5nzVQIYhgHIfiOJYva"
+      },
+      {
+        "title": "Talking in Your Sleep",
+        "artist": "The Romantics",
+        "duration_ms": 235520,
+        "trackId": "1LVDyF6lGAPQGiL09X9m01"
+      },
+      {
+        "title": "Love the One You're With",
+        "artist": "Stephen Stills",
+        "duration_ms": 184733,
+        "trackId": "3NNkJwiHucP5QyUEAIMXra"
+      },
+      {
+        "title": "Stranger",
+        "artist": "Stephen Stills",
+        "duration_ms": 178333,
+        "trackId": "5QTCFAfdrJgaabRzWwNEHa"
+      },
+      {
+        "title": "Rooms on Fire",
+        "artist": "Stevie Nicks",
+        "duration_ms": 274520,
+        "trackId": "0QVlQTzp10Tj4Xql9ZRJzo"
+      },
+      {
+        "title": "Take the Money and Run",
+        "artist": "Steve Miller Band",
+        "duration_ms": 170173,
+        "trackId": "1ZhrREyOOeFV6TxDOyiPwu"
+      },
+      {
+        "title": "Freedom Overspill",
+        "artist": "Steve Winwood",
+        "duration_ms": 337333,
+        "trackId": "7b4L2Hx4gAnpZvhhTBpJ9g"
+      },
+      {
+        "title": "Too Much Time on My Hands",
+        "artist": "Styx",
+        "duration_ms": 271266,
+        "trackId": "4hWUOIDHda9XOb1zDchftP"
+      },
+      {
+        "title": "Better Be Good to Me",
+        "artist": "Tina Turner",
+        "duration_ms": 222040,
+        "trackId": "47FgeOsQyPhbwd7ZAyiBJo"
+      },
+      {
+        "title": "I Saw the Light",
+        "artist": "Todd Rundgren",
+        "duration_ms": 182800,
+        "trackId": "6nwBxtF0W3Quxf1dht2xLr"
+      },
+      {
+        "title": "Love Is a Long Road",
+        "artist": "Tom Petty",
+        "duration_ms": 247600,
+        "trackId": "4PJEK76V3A1S0XzZJuTWh7"
+      },
+      {
+        "title": "You Wreck Me",
+        "artist": "Tom Petty",
+        "duration_ms": 202893,
+        "trackId": "0YkbYk24ODhuewb79zZZzM"
+      },
+      {
+        "title": "Dogs on the Run",
+        "artist": "Tom Petty and the Heartbreakers",
+        "duration_ms": 220893,
+        "trackId": "4YbxoqB6YZlwOTRLC4ml7q"
+      },
+      {
+        "title": "The Wild One,Forever",
+        "artist": "Tom Petty and the Heartbreakers",
+        "duration_ms": 183400,
+        "trackId": "6I3JRwx6jAF3wozmy6uiYW"
+      },
+      {
+        "title": "Wildflowers",
+        "artist": "Tom Petty",
+        "duration_ms": 190320,
+        "trackId": "2Pr1nZpt8A8WP7QYpyq6L3"
+      },
+      {
+        "title": "Between Two Worlds",
+        "artist": "Tom Petty and the Heartbreakers",
+        "duration_ms": 313226,
+        "trackId": "7aSOQIbnPKwq3PE4oYKyjZ"
+      },
+      {
+        "title": "The Damage You've Done",
+        "artist": "Tom Petty and the Heartbreakers",
+        "duration_ms": 233226,
+        "trackId": "464jBiFTutMrDujJTKYGiY"
+      },
+      {
+        "title": "Georgy Porgy",
+        "artist": "Toto",
+        "duration_ms": 247592,
+        "trackId": "5jQcJ2st6yHWhUBjoDoZPH"
+      },
+      {
+        "title": "The Unforgettable Fire",
+        "artist": "U2",
+        "duration_ms": 293400,
+        "trackId": "1gl3GmTDG7CO1JI8ILtGcu"
+      },
+      {
+        "title": "Cherry Pie",
+        "artist": "Warrant",
+        "duration_ms": 201026,
+        "trackId": "7LygtNjQ65PSdzVjUnHXQb"
+      },
+      {
+        "title": "Lawyers,Guns and Money",
+        "artist": "Warren Zevon",
+        "duration_ms": 210480,
+        "trackId": "64dHj8ZxaI2Wj0brEehVMN"
+      },
+      {
+        "title": "Give Me All Your Love",
+        "artist": "Whitesnake",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Rhythm of Love",
+        "artist": "Yes",
+        "duration_ms": 292173,
+        "trackId": "7Jgz1CgFVfBmtYJ1lc0UXa"
+      },
+      {
+        "title": "Got Me Under Pressure",
+        "artist": "ZZ Top",
+        "duration_ms": 240400,
+        "trackId": "5jLkDST1tccGGuuf9eWY17"
+      },
+      {
+        "title": "Get It Right Next Time",
+        "artist": "Gerry Rafferty",
+        "duration_ms": 282040,
+        "trackId": "0o3HJmXnQPRX4jymsmk3sS"
+      }
+    ],
+    "art": "v_rock"
+  },
+  {
+    "id": "stockyard-fm",
+    "name": "Stockyard FM",
+    "tracks": [
+      {
+        "title": "Overpowered",
+        "artist": "Róisín Murphy",
+        "duration_ms": 309173,
+        "trackId": "7di4QTqNCZjX4JUFKhWQsr"
+      },
+      {
+        "title": "Million Dollar Baby",
+        "artist": "Tommy Richman",
+        "duration_ms": 155151,
+        "trackId": "5AJ9hqTS2wcFQCELCFRO7A"
+      },
+      {
+        "title": "One Night/All Night",
+        "artist": "Justice & Tame Impala",
+        "duration_ms": 276066,
+        "trackId": "2Oidi4pAbR9X81PBaV71N8"
+      },
+      {
+        "title": "Emerge",
+        "artist": "Fischerspooner",
+        "duration_ms": 288306,
+        "trackId": "3bI1g9RRpYnrBzLvnaq2pl"
+      },
+      {
+        "title": "Paradise",
+        "artist": "ANOTR",
+        "duration_ms": 234649,
+        "trackId": "35zBE6B2fTGuYsFPfnLx1l"
+      },
+      {
+        "title": "Abu Simbel",
+        "artist": "Rampa & WhoMadeWho",
+        "duration_ms": 226652,
+        "trackId": "4WJ4jbkCbsgmeWPGRLJta6"
+      },
+      {
+        "title": "You Move Me",
+        "artist": "Neil Frances",
+        "duration_ms": 266307,
+        "trackId": "5OC9zEtbRPSD4KmZVm3XZp"
+      },
+      {
+        "title": "No Stress",
+        "artist": "CMD/CTRL",
+        "duration_ms": 225932,
+        "trackId": "51dkS4zglcRYkPiWBDZSic"
+      },
+      {
+        "title": "All U Writers",
+        "artist": "!!!",
+        "duration_ms": 293409,
+        "trackId": "0XFTpJocd0MiwKriqvDAEM"
+      },
+      {
+        "title": "Off the Grid",
+        "artist": "!!! ft. Meah Pace",
+        "duration_ms": 228304,
+        "trackId": "4y2OemUjvs15S4oHui3Rv7"
+      },
+      {
+        "title": "Never Come Back",
+        "artist": "Caribou",
+        "duration_ms": 305480,
+        "trackId": "09Duj3JrvK9jhMNpSqZ8f4"
+      },
+      {
+        "title": "Space Invader",
+        "artist": "Digitalism",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Inner Light",
+        "artist": "Elderbrook & Bob Moses",
+        "duration_ms": 257985,
+        "trackId": "40tPP3K10yMZxwnT65REKj"
+      },
+      {
+        "title": "Storm I",
+        "artist": "Gener8ion & Yung Lean",
+        "duration_ms": 209800,
+        "trackId": "0MZDXMvVYDuBEhZ1G1vJS5"
+      },
+      {
+        "title": "There Is Only Us",
+        "artist": "Favored Nations",
+        "duration_ms": 274761,
+        "trackId": "5RNcYevBvQdlJ6thUDO2vj"
+      },
+      {
+        "title": "Only One",
+        "artist": "Fcukers",
+        "duration_ms": 145380,
+        "trackId": "2Df1qZun61Mrj4xo6ndtTy"
+      },
+      {
+        "title": "Bring Me Down",
+        "artist": "Fred Jesse",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Nightmare",
+        "artist": "HEALTH",
+        "duration_ms": 209745,
+        "trackId": "3sz7nEH1eweg88MElOXHoa"
+      },
+      {
+        "title": "Soon",
+        "artist": "Holy Ghost!",
+        "duration_ms": 258856,
+        "trackId": "1OhSF4FqHP8QErLpjfbmMU"
+      },
+      {
+        "title": "Hungry Child",
+        "artist": "Hot Chip",
+        "duration_ms": 365240,
+        "trackId": "4oUpMbVekidEUpVWOqWgr7"
+      },
+      {
+        "title": "Afterimage",
+        "artist": "Justice ft. RIMON",
+        "duration_ms": 245560,
+        "trackId": "4IsbtqsROVspyi7kzh3Vkx"
+      },
+      {
+        "title": "Time Machine",
+        "artist": "Kitty Ca$h,Thundercat & James Fauntleroy",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "North American Scum",
+        "artist": "LCD Soundsystem",
+        "duration_ms": 328706,
+        "trackId": "29ufIwomYfLbWBxPMdaUZm"
+      },
+      {
+        "title": "I Wanna Be Your Slave",
+        "artist": "Måneskin",
+        "duration_ms": 173346,
+        "trackId": "4pt5fDVTg5GhEvEtlz9dKk"
+      },
+      {
+        "title": "Monroe",
+        "artist": "Mount Kimbie",
+        "duration_ms": 281027,
+        "trackId": "2CFQhsE794KbbyROs5Iocx"
+      },
+      {
+        "title": "Across That Fine Line",
+        "artist": "Nation of Language",
+        "duration_ms": 325325,
+        "trackId": "0naG5PyrfwJQ0xtuQ1BGCM"
+      },
+      {
+        "title": "Even Angels Ghost",
+        "artist": "Overmono & Kindora",
+        "duration_ms": 262976,
+        "trackId": "7z7ryj6ayB8z6MPKMm7JbT"
+      },
+      {
+        "title": "Good Lies",
+        "artist": "Overmono",
+        "duration_ms": 160127,
+        "trackId": "1ZnghCVtXCrtmKJH32z4UK"
+      },
+      {
+        "title": "Illegal",
+        "artist": "PinkPantheress",
+        "duration_ms": 149666,
+        "trackId": "1WmBVbFmLt0w6zPP37TeCG"
+      },
+      {
+        "title": "French Dip",
+        "artist": "Psychic Mirrors",
+        "duration_ms": 254185,
+        "trackId": "55JkJrxtTzB2WHvUXOw8s1"
+      },
+      {
+        "title": "4eva",
+        "artist": "Shygirl,Empress Of & Kingdom",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Internet Star",
+        "artist": "Slayyyter",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Interesting",
+        "artist": "The Dare",
+        "duration_ms": 200975,
+        "trackId": "5YcAUUm3SSsA9nqBWtjM8V"
+      },
+      {
+        "title": "Do It",
+        "artist": "underscores",
+        "duration_ms": 213145,
+        "trackId": "4BBL8YQ1SUhSbcsEguX8kL"
+      },
+      {
+        "title": "Mangetout (The Dare Remix)",
+        "artist": "Wet Leg & The Dare",
+        "duration_ms": 200192,
+        "trackId": "7gxJ3kIFC622QXk6u6HvTF"
+      },
+      {
+        "title": "What Love Is",
+        "artist": "Zimmer90",
+        "duration_ms": 220373,
+        "trackId": "6eF2psRQNVS3EbIZ1q5NV3"
+      },
+      {
+        "title": "Playa Rosa Theme",
+        "artist": "Alex Frankel",
+        "duration_ms": 0,
+        "trackId": ""
+      }
+    ],
+    "art": "stockyard_fm"
+  },
+  {
+    "id": "symphony-fm",
+    "name": "Symphony FM",
+    "tracks": [
+      {
+        "title": "Symphony No. 5 III. Allegro Molto",
+        "artist": "Jean Sibelius",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Symphony No. 6 Allegro Energico",
+        "artist": "Mahler",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Messiah",
+        "artist": "George Frideric Handel",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Les Préludes",
+        "artist": "Franz Liszt",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Concerto for Orchestra",
+        "artist": "Witold Lutosławski",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Piano Concerto No. 2",
+        "artist": "Sergei Prokofiev",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Nocturnes,L. 91: II. Fêtes",
+        "artist": "Claude Debussy",
+        "duration_ms": 406440,
+        "trackId": "6h6hZh26KVOFWRfBjOwUBF"
+      },
+      {
+        "title": "Symphony No. 5 in E Minor",
+        "artist": "Pyotr Ilyich Tchaikovsky",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Symphony No. 7 in A Major",
+        "artist": "Ludwig van Beethoven",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Sinfonia Concertante for Violin and Viola in E-Flat Major",
+        "artist": "Wolfgang Amadeus Mozart",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Mass in B Minor",
+        "artist": "Johann Sebastian Bach",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Symphony No. 3 in F Major",
+        "artist": "Johannes Brahms",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Sinfonietta,JW VI/18: V. Allegro",
+        "artist": "Leoš Janáček",
+        "duration_ms": 403800,
+        "trackId": "69gDFDKTa2uX25Rd2tUJVT"
+      },
+      {
+        "title": "La valse,M. 72",
+        "artist": "Maurice Ravel",
+        "duration_ms": 709280,
+        "trackId": "5dTafapmA3d9fPtH4raJgj"
+      },
+      {
+        "title": "Erlkönig,Op. 1,D. 328",
+        "artist": "Franz Schubert",
+        "duration_ms": 243040,
+        "trackId": "7jMYKVrZHf34LDqZopgREi"
+      },
+      {
+        "title": "Symphony No. 5 in D Minor",
+        "artist": "Dmitri Shostakovich",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Symphony No. 5 in E-Flat Major",
+        "artist": "Jean Sibelius",
+        "duration_ms": 0,
+        "trackId": ""
+      }
+    ],
+    "art": "symphony_fm"
+  },
+  {
+    "id": "circoloco-records-radio",
+    "name": "CircoLoco Records Radio",
+    "tracks": [
+      {
+        "title": "Floral",
+        "artist": "Skream",
+        "duration_ms": 296793,
+        "trackId": "2Dxb8R2sgIGFdVwH1xEQkr"
+      },
+      {
+        "title": "Rhythm of the Night",
+        "artist": "Michael Bibi",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Let It Go",
+        "artist": "Mind Against",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Home Now",
+        "artist": "Aline Umber & Krol ft. Tillmann Ostendarp",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Coming Back to Life",
+        "artist": "Aline Umber & Maxime dB ft. Andre Baum",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Silver Lines",
+        "artist": "ANOTR ft. Emily Warren",
+        "duration_ms": 201296,
+        "trackId": "7pJYaiuMMGAwhj54H0M295"
+      },
+      {
+        "title": "Bickering",
+        "artist": "Black Lounge",
+        "duration_ms": 174624,
+        "trackId": "5tLjOIJk5t4y9gezuBdqKB"
+      },
+      {
+        "title": "Last Night",
+        "artist": "Carlita & Bakar",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "I FEEL LOVE",
+        "artist": "Chloé Caillet & MYD",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "We On This Ride",
+        "artist": "Chris Stussy",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Never Look Back",
+        "artist": "DJ Tennis ft. Tomike",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "CLOWN",
+        "artist": "The Ghostbusters",
+        "duration_ms": 552100,
+        "trackId": "3O1sMHcNVoAn3vIZIIYU6L"
+      },
+      {
+        "title": "Positive",
+        "artist": "Jamback",
+        "duration_ms": 169846,
+        "trackId": "0cZN3g7rtfNE6vsmX0k8OF"
+      },
+      {
+        "title": "Don't Break My Heart",
+        "artist": "Jimi Jules",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Turbo Rosso",
+        "artist": "Jimi Jules",
+        "duration_ms": 348849,
+        "trackId": "1SxhMuT0ZquIphMXJ8yFAz"
+      },
+      {
+        "title": "Addicted",
+        "artist": "Larry Latenight",
+        "duration_ms": 218798,
+        "trackId": "2q4ihvgDdJp7TxS5cNipao"
+      },
+      {
+        "title": "ROCKMI",
+        "artist": "Map.ache",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Mystery of Raw",
+        "artist": "Michael Bibi & KETTAMA",
+        "duration_ms": 228923,
+        "trackId": "2v4NP088R6LUgFBDF9JqBg"
+      },
+      {
+        "title": "Collect the Commas",
+        "artist": "PAWSA",
+        "duration_ms": 221339,
+        "trackId": "5e3NwBC0E6xjX9c1Uc8RHy"
+      },
+      {
+        "title": "Body Rock FM",
+        "artist": "PAWSA & Fast Eddie",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "CeeSeeMe",
+        "artist": "Pionel",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "This Rhythm",
+        "artist": "Prospa ft. RAHH",
+        "duration_ms": 189960,
+        "trackId": "4NtQwxR7o3ixPVKLyOTS66"
+      },
+      {
+        "title": "Baby",
+        "artist": "Prospa & Murda Beatz",
+        "duration_ms": 193384,
+        "trackId": "5q6QXK4K3DvIlwGEtElny3"
+      },
+      {
+        "title": "The Church (DJ Lag & Palms Trax Remix)",
+        "artist": "Rampa",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Deep n Sexy",
+        "artist": "Rossi & Demi",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Bootlicker",
+        "artist": "Seth Troxler",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "The Attention Deficit Track",
+        "artist": "Skream & Jackmaster",
+        "duration_ms": 228420,
+        "trackId": "50b8F89cjOpHvfitdHl0Ex"
+      }
+    ],
+    "art": "circoloco"
+  },
+  {
+    "id": "radio-on-u",
+    "name": "Radio On-U",
+    "tracks": [
+      {
+        "title": "Skylarking",
+        "artist": "Horace Andy",
+        "duration_ms": 181453,
+        "trackId": "36MPUMdBhB8E8mdQcsjpUv"
+      },
+      {
+        "title": "Dub Inspector",
+        "artist": "Adrian Sherwood",
+        "duration_ms": 212426,
+        "trackId": "5AIKPghuzPKGMLSY2L8xle"
+      },
+      {
+        "title": "Caught You in a Lie",
+        "artist": "Louisa Mark",
+        "duration_ms": 408560,
+        "trackId": "44EIYyIQdBgMQZFg3zaIzX"
+      },
+      {
+        "title": "I'm So Sorry",
+        "artist": "Carroll Thompson",
+        "duration_ms": 263160,
+        "trackId": "6aeH5GJQ3gu9sgzhlLXm4M"
+      },
+      {
+        "title": "Big Ship",
+        "artist": "Freddie McGregor",
+        "duration_ms": 198826,
+        "trackId": "6HpjJaxJki9ubKp4aXow8b"
+      },
+      {
+        "title": "Everything I Own",
+        "artist": "Ken Boothe",
+        "duration_ms": 229506,
+        "trackId": "3yGdLMObhf3IbmzfLohAAh"
+      },
+      {
+        "title": "Ras Menilik Congo (Harp)",
+        "artist": "Augustus Pablo",
+        "duration_ms": 153506,
+        "trackId": "337cVLV2zbwqI74npnzmMj"
+      },
+      {
+        "title": "Frontline Dub",
+        "artist": "Creation Rebel",
+        "duration_ms": 188960,
+        "trackId": "2rvDU7Suf9ADcDPsqNd2LW"
+      },
+      {
+        "title": "Mr. Cop",
+        "artist": "Gregory Isaacs",
+        "duration_ms": 232013,
+        "trackId": "4bAhw5gpg1G2zVbfFngEiV"
+      },
+      {
+        "title": "Silly Games",
+        "artist": "Janet Kay",
+        "duration_ms": 233853,
+        "trackId": "0guF2R9laiv7Q2v8UDA1xZ"
+      },
+      {
+        "title": "I Am in Love",
+        "artist": "Jennifer Lara",
+        "duration_ms": 211426,
+        "trackId": "3ihUEHni4ACzTLQL9mUgJL"
+      },
+      {
+        "title": "Black Panta",
+        "artist": "Lee Perry & The Upsetters",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Under Me Sleng Teng Version",
+        "artist": "King Jammy",
+        "duration_ms": 235933,
+        "trackId": "3rVJlhj01oQaENK8ChcMiH"
+      },
+      {
+        "title": "Hurt So Good",
+        "artist": "Susan Cadogan",
+        "duration_ms": 185093,
+        "trackId": "5zFwjMfTQaFKo5iYHDCTQO"
+      },
+      {
+        "title": "Jah Jah Dub the Conqueror",
+        "artist": "The Aggrovators,Linval Thompson,Bunny Lee & Prince Fatty",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Ragnampaiza Version",
+        "artist": "The Revolutionaries",
+        "duration_ms": 0,
+        "trackId": ""
+      }
+    ],
+    "art": "on_u"
+  },
+  {
+    "id": "worldwide-fm",
+    "name": "Worldwide FM",
+    "tracks": [
+      {
+        "title": "Smile",
+        "artist": "Jamiroquai",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Don't Send Me Away",
+        "artist": "Garfield Fleming",
+        "duration_ms": 325811,
+        "trackId": "1VQ4vNasNIrgOKjVpb1aVM"
+      },
+      {
+        "title": "Slope VIP",
+        "artist": "Facta ft. Warrior Queen & Killa P",
+        "duration_ms": 232490,
+        "trackId": "20ljzvUp8huIzKVWABVj72"
+      },
+      {
+        "title": "Atmosphere Strut",
+        "artist": "Cloud One",
+        "duration_ms": 562626,
+        "trackId": "1aepkYPqLWGTCLnRGSRkRB"
+      },
+      {
+        "title": "The First Time Ever I Saw Your Face",
+        "artist": "Roberta Flack",
+        "duration_ms": 260666,
+        "trackId": "0SxFyA4FqmEQqZVuAlg8lf"
+      },
+      {
+        "title": "Do It for You",
+        "artist": "Moses Ideka & Phil",
+        "duration_ms": 214046,
+        "trackId": "4ZxdIXCycwS16uEaO4Mlby"
+      },
+      {
+        "title": "Star Chasers",
+        "artist": "4hero",
+        "duration_ms": 292893,
+        "trackId": "5AoOfPXUZpQr7SPWFldB9f"
+      },
+      {
+        "title": "Yoppa Ratta",
+        "artist": "Dongurizu",
+        "duration_ms": 235319,
+        "trackId": "117OGGbxlfymL40prwoRgZ"
+      },
+      {
+        "title": "Brasil de Capoeira",
+        "artist": "Fejão ft. Samtheman",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Skhaftin Saka Fonque",
+        "artist": "Atmos Blaq",
+        "duration_ms": 374237,
+        "trackId": "2PPPgDip0zSXqpt5vWk980"
+      },
+      {
+        "title": "Maktoub",
+        "artist": "Alewya",
+        "duration_ms": 161178,
+        "trackId": "2oiLDyYVLnUUDKcdnLm9va"
+      },
+      {
+        "title": "What You Won't Do for Love",
+        "artist": "Bobby Caldwell",
+        "duration_ms": 286493,
+        "trackId": "6Dk5fHTvH897XrVzCO64Mx"
+      },
+      {
+        "title": "Hold Tight",
+        "artist": "Change",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "International Man",
+        "artist": "Champion,Bakey & Jamakabi",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Glad to Know You",
+        "artist": "Chaz Jankel",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Moral Tem Hora",
+        "artist": "Cristina Camargo",
+        "duration_ms": 167921,
+        "trackId": "3hKSruI8Nl1lotngDEMPwW"
+      },
+      {
+        "title": "Kamikazi",
+        "artist": "D'Angelo",
+        "duration_ms": 262981,
+        "trackId": "5NsWLe50IEKoV99IShQg86"
+      },
+      {
+        "title": "Rebirth of Slick (Cool Like Dat)",
+        "artist": "Digable Planets",
+        "duration_ms": 261265,
+        "trackId": "26q6YTrXt9l8qshIveiTX9"
+      },
+      {
+        "title": "Love from the Sun",
+        "artist": "Elements of Life ft. Rahsaan Patterson & Cindy Mizelle",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Del Oro",
+        "artist": "Floating Points",
+        "duration_ms": 374122,
+        "trackId": "3YGFZ8rIsAA5zQvvoeCaW0"
+      },
+      {
+        "title": "If There Are Health Food Stores,Then What Is Everything Else",
+        "artist": "Food Courts",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Think Twice",
+        "artist": "Gilles Peterson's Havana Cultura Band ft. Danay & Carina",
+        "duration_ms": 374280,
+        "trackId": "1JKNnzTCJLznN6OjxeAG7a"
+      },
+      {
+        "title": "Japan Greatly",
+        "artist": "Izco ft. Reek0 & S.I.",
+        "duration_ms": 197539,
+        "trackId": "43vHd3oZrp6poot3Us3o6t"
+      },
+      {
+        "title": "Don't You Know",
+        "artist": "Jan Hammer Group",
+        "duration_ms": 180077,
+        "trackId": "3T37jKtvQzNExmz3DuQNoz"
+      },
+      {
+        "title": "Samurai",
+        "artist": "Jazztronik",
+        "duration_ms": 509812,
+        "trackId": "7Bf2Dv4nrOreqc0BeXwSgn"
+      },
+      {
+        "title": "Stone Kold Krazy Luv",
+        "artist": "Jesse Johnson & Dâm-Funk",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Yu Done Know",
+        "artist": "Klash & Brown",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Lion",
+        "artist": "Little Simz & Obongjayar",
+        "duration_ms": 177718,
+        "trackId": "2JnMEz1aD9m6bZAXUXFliU"
+      },
+      {
+        "title": "Qué es lo que Haré para Amarte",
+        "artist": "Luis Antonio Díaz y Su Sol Banda",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Militant Don",
+        "artist": "Mala & Maggu",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Thank You Deeply",
+        "artist": "Mystery Tiime",
+        "duration_ms": 219665,
+        "trackId": "3M5WV9RArpmgbIOhgUi0Xe"
+      },
+      {
+        "title": "Fanga",
+        "artist": "Narasimha",
+        "duration_ms": 209769,
+        "trackId": "2DykxprHbMOi4HlOGVXBo3"
+      },
+      {
+        "title": "No Me Busques",
+        "artist": "Omar Apollo",
+        "duration_ms": 131825,
+        "trackId": "4uJTuWY1iJmyXWUtBPEKKt"
+      },
+      {
+        "title": "Ain't It Time",
+        "artist": "Queen Yahna",
+        "duration_ms": 233693,
+        "trackId": "5mYy5dzgXln1otSdy54scD"
+      },
+      {
+        "title": "McDonalds Drug Money",
+        "artist": "Roy Ayers,Thundercat & Om'Mas Keith",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Aaj Shanibar",
+        "artist": "Rupa",
+        "duration_ms": 479629,
+        "trackId": "31KWQUc0jo0qjZeqduEovA"
+      },
+      {
+        "title": "Si Phan Don Lovers Rock",
+        "artist": "Srirajah Sound System ft. Molam Inteng Keawbula",
+        "duration_ms": 311508,
+        "trackId": "6gnBgbgX4jSVsfULh2fg41"
+      },
+      {
+        "title": "I'm a Sucker for Your Love",
+        "artist": "Teena Marie",
+        "duration_ms": 352440,
+        "trackId": "43WdNWCjQvpBgjG6xp6yVU"
+      },
+      {
+        "title": "Free as the Wind",
+        "artist": "The Crusaders",
+        "duration_ms": 375666,
+        "trackId": "4Uvi0dLlajo5hz1Vsnu7Cc"
+      },
+      {
+        "title": "My Love Your Love",
+        "artist": "Zena",
+        "duration_ms": 369357,
+        "trackId": "1KPqm1lab1tBfx0m87M9xR"
+      }
+    ],
+    "art": "worldwide_fm"
+  },
+  {
+    "id": "la-ola",
+    "name": "Radio La Ola",
+    "tracks": [
+      {
+        "title": "La Cartera",
+        "artist": "Orquesta Harlow",
+        "duration_ms": 386853,
+        "trackId": "1mpKcP8f2gQrInkh2FLb1N"
+      },
+      {
+        "title": "Descarga Cubana",
+        "artist": "Cachao",
+        "duration_ms": 183373,
+        "trackId": "0ofRkUthhw6Zk0HIQrh0wI"
+      },
+      {
+        "title": "No Hay Cama Pa' Tanta Gente",
+        "artist": "El Gran Combo de Puerto Rico",
+        "duration_ms": 268106,
+        "trackId": "6InAsgddPjAcuF7mSHDT8K"
+      },
+      {
+        "title": "Mi Tierra",
+        "artist": "Gloria Estefan",
+        "duration_ms": 278333,
+        "trackId": "41LiGcvaTkXHyPjfsxKvWv"
+      },
+      {
+        "title": "Sopa de Caracol",
+        "artist": "Banda Blanca",
+        "duration_ms": 289018,
+        "trackId": "6snQUV9V5XHaLL1S0KoxlJ"
+      },
+      {
+        "title": "Soy Guajiro",
+        "artist": "Willy Chirino",
+        "duration_ms": 319480,
+        "trackId": "0dgsulvzd61MWCBNVjJcdR"
+      },
+      {
+        "title": "La Hija de Lola",
+        "artist": "Charlie Palmieri",
+        "duration_ms": 272066,
+        "trackId": "5xS8g8E2mPuIjCbxQj2Yx4"
+      },
+      {
+        "title": "Ligia Elena",
+        "artist": "Willie Colón & Rubén Blades",
+        "duration_ms": 364160,
+        "trackId": "38UKG3bIB4gT3EzQqE3eEm"
+      },
+      {
+        "title": "Caballo Viejo",
+        "artist": "Roberto Torres",
+        "duration_ms": 420333,
+        "trackId": "1anvIYY3hAtLL72lJA5z44"
+      },
+      {
+        "title": "Pedro Navaja",
+        "artist": "Willie Colón & Rubén Blades",
+        "duration_ms": 445080,
+        "trackId": "7aKs8kWKKau0SDgaeyZMAX"
+      },
+      {
+        "title": "Besito de Coco",
+        "artist": "Celia Cruz ft. Johnny Pacheco",
+        "duration_ms": 267693,
+        "trackId": "0dk38kFCydem9YA2NP1RPO"
+      },
+      {
+        "title": "Que Viva Changó",
+        "artist": "Albita Rodríguez & Willy Chirino",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Qué Bueno Baila Usted",
+        "artist": "Benny Moré",
+        "duration_ms": 195213,
+        "trackId": "2neo16Ul8us4UJJDlVsX44"
+      },
+      {
+        "title": "Bemba Colorá",
+        "artist": "Celia Cruz",
+        "duration_ms": 211866,
+        "trackId": "6Accdr7Gaply5Ottq7ZmKV"
+      },
+      {
+        "title": "Anacaona",
+        "artist": "Cheo Feliciano",
+        "duration_ms": 252573,
+        "trackId": "2YK6aZ2iZtzhSl3v2AelIJ"
+      },
+      {
+        "title": "Brujería",
+        "artist": "El Gran Combo de Puerto Rico",
+        "duration_ms": 205813,
+        "trackId": "0k1hbeZodoEw34FAdbh8xM"
+      },
+      {
+        "title": "Tú con Él",
+        "artist": "Frankie Ruiz",
+        "duration_ms": 301413,
+        "trackId": "4SQQXTfDQQzqMYt9Ems7A1"
+      },
+      {
+        "title": "Kuku-Cha Ku-Cha",
+        "artist": "Hansel y Raúl",
+        "duration_ms": 261026,
+        "trackId": "71oR8xwmeAMHhUejaBgO9d"
+      },
+      {
+        "title": "Periódico de Ayer",
+        "artist": "Héctor Lavoe",
+        "duration_ms": 411653,
+        "trackId": "0qoQy26r8DWxTH5XWAmnc8"
+      },
+      {
+        "title": "Rebelión (No le Pegue a la Negra)",
+        "artist": "Joe Arroyo y La Verdad",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Pavo Real",
+        "artist": "José Luis Rodríguez",
+        "duration_ms": 230280,
+        "trackId": "1IQFvg4IgKwfU9u9tnlF9F"
+      },
+      {
+        "title": "El Tiguerón",
+        "artist": "Jossie Esteban & La Patrulla 15",
+        "duration_ms": 309580,
+        "trackId": "5Rqn3r18qjiftrkljOr9cu"
+      },
+      {
+        "title": "Llorarás",
+        "artist": "Oscar D'León",
+        "duration_ms": 222200,
+        "trackId": "6QJ1F9DrlsRSmKDcdVS0Oy"
+      },
+      {
+        "title": "Catalina la O",
+        "artist": "Pete \"El Conde\" Rodríguez (0)",
+        "duration_ms": 313186,
+        "trackId": "1BnQEJVFSqKO2OXOvZsytn"
+      },
+      {
+        "title": "Abusadora",
+        "artist": "Wilfrido Vargas",
+        "duration_ms": 249626,
+        "trackId": "2aDFka2ORQkraeJXkYkGxl"
+      }
+    ],
+    "art": "la_ola"
+  },
+  {
+    "id": "vice-city-fm",
+    "name": "Vice City FM",
+    "tracks": [
+      {
+        "title": "Wild Heart",
+        "artist": "Stevie Nicks",
+        "duration_ms": 396546,
+        "trackId": "3CI74gtEc999nnrg9pfYJH"
+      },
+      {
+        "title": "Lips Like Sugar",
+        "artist": "Echo & the Bunnymen",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Name and Number",
+        "artist": "Curiosity Killed the Cat",
+        "duration_ms": 242066,
+        "trackId": "3GVWkE986G5YtrmMWCkKOf"
+      },
+      {
+        "title": "A Good Heart",
+        "artist": "Feargal Sharkey",
+        "duration_ms": 281800,
+        "trackId": "4umQbcdBF3YVsNBvvnFLiX"
+      },
+      {
+        "title": "Thieves Like Us",
+        "artist": "New Order",
+        "duration_ms": 237680,
+        "trackId": "0kQTkXqjtWSPCM2D14cGq3"
+      },
+      {
+        "title": "Kiss and Tell",
+        "artist": "Bryan Ferry",
+        "duration_ms": 292560,
+        "trackId": "0QKMpeUWAGPg8165wmah1T"
+      },
+      {
+        "title": "Loverboy",
+        "artist": "Billy Ocean",
+        "duration_ms": 249360,
+        "trackId": "1rG2EZw9GJuBPleLhS64sn"
+      },
+      {
+        "title": "Shattered Dreams",
+        "artist": "Johnny Hates Jazz",
+        "duration_ms": 209960,
+        "trackId": "03Y9Gez0KGG8zYY3KWIqdk"
+      },
+      {
+        "title": "We Don't Have to Take Our Clothes Off",
+        "artist": "Jermaine Stewart",
+        "duration_ms": 293240,
+        "trackId": "7o9KG7iQY8KACz7PZXYpyv"
+      },
+      {
+        "title": "Miss Me Blind",
+        "artist": "Culture Club",
+        "duration_ms": 269893,
+        "trackId": "5FlOKGuMdqPgssO4L2wG6O"
+      },
+      {
+        "title": "Wishing (If I Had a Photograph of You)",
+        "artist": "A Flock of Seagulls",
+        "duration_ms": 330960,
+        "trackId": "4X1FfE52FxAT83kiKdWkM2"
+      },
+      {
+        "title": "Vanity Kills",
+        "artist": "ABC",
+        "duration_ms": 209133,
+        "trackId": "2tmRUfuG9GtXgvCfr30PoT"
+      },
+      {
+        "title": "Fake",
+        "artist": "Alexander O'Neal",
+        "duration_ms": 235493,
+        "trackId": "3wN45r0Lz73AQcuvY2pdVe"
+      },
+      {
+        "title": "Imagination",
+        "artist": "Belouis Some",
+        "duration_ms": 214613,
+        "trackId": "0DJFfzpoWz0wiaBzqcSeuh"
+      },
+      {
+        "title": "E=MC²",
+        "artist": "Big Audio Dynamite",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Flesh for Fantasy",
+        "artist": "Billy Idol",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Don't Tell Me",
+        "artist": "Blancmange",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Searching",
+        "artist": "Change",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Working with Fire and Steel",
+        "artist": "China Crisis",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Crime Pays",
+        "artist": "Daryl Hall & John Oates",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "People Are People",
+        "artist": "Depeche Mode",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "State of Independence",
+        "artist": "Donna Summer",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "She Works Hard for the Money",
+        "artist": "Donna Summer",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Kiss the Bride",
+        "artist": "Elton John",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Sometimes",
+        "artist": "Erasure",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Good Thing",
+        "artist": "Fine Young Cannibals",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Precious Little Diamond",
+        "artist": "Fox the Fox",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Land of Confusion",
+        "artist": "Genesis",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Things Can Only Get Better",
+        "artist": "Howard Jones",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "What's on Your Mind (Pure Energy)",
+        "artist": "Information Society",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Who Found Who",
+        "artist": "Jellybean ft. Elisa Fiorillo",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Steppin' Out",
+        "artist": "Joe Jackson",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Another Life",
+        "artist": "Kano",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "I'm Alright",
+        "artist": "Kenny Loggins",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "White Horse",
+        "artist": "Laid Back",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Bakerman",
+        "artist": "Laid Back",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Dancing on the Ceiling",
+        "artist": "Lionel Richie",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "All Night Long (All Night)",
+        "artist": "Lionel Richie",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Blow the House Down",
+        "artist": "Living in a Box",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Break My Stride",
+        "artist": "Matthew Wilder",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Words",
+        "artist": "Missing Persons",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Dr. Beat",
+        "artist": "Miami Sound Machine",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "When the Lights Go Out",
+        "artist": "Naked Eyes",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "If You Leave",
+        "artist": "Orchestral Manoeuvres in the Dark",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Cars and Girls",
+        "artist": "Prefab Sprout",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Duel",
+        "artist": "Propaganda",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Heartbeat",
+        "artist": "Red 7",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "I Didn't Mean to Turn You On",
+        "artist": "Robert Palmer",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Infatuation",
+        "artist": "Rod Stewart",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Love Song",
+        "artist": "Simple Minds",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Alive and Kicking",
+        "artist": "Simple Minds",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Money's Too Tight (to Mention)",
+        "artist": "Simply Red",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Winners",
+        "artist": "Stanley Clarke & George Duke",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Valerie",
+        "artist": "Steve Winwood",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "If You Love Somebody Set Them Free",
+        "artist": "Sting",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Talk Talk",
+        "artist": "Talk Talk",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Head over Heels",
+        "artist": "Tears for Fears",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "You Might Think",
+        "artist": "The Cars",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Just Like Heaven",
+        "artist": "The Cure",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Passion",
+        "artist": "The Flirts",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Suddenly Last Summer",
+        "artist": "The Motels",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Neutron Dance",
+        "artist": "The Pointer Sisters",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Hot Together",
+        "artist": "The Pointer Sisters",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Walking on the Moon",
+        "artist": "The Police",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Lucretia My Reflection",
+        "artist": "The Sisters of Mercy",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Love on Your Side",
+        "artist": "Thompson Twins",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "This Is the Day",
+        "artist": "The The",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Steamy Windows",
+        "artist": "Tina Turner",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Everybody Have Fun Tonight",
+        "artist": "Wang Chung",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Bridge to Your Heart",
+        "artist": "Wax",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "We Don't Need Another Hero (Thunderdome)",
+        "artist": "Tina Turner",
+        "duration_ms": 0,
+        "trackId": ""
+      }
+    ],
+    "art": "vice_city_fm"
+  },
+  {
+    "id": "vcrr",
+    "name": "VCRR",
+    "tracks": [
+      {
+        "title": "Nokia",
+        "artist": "Drake",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Bad and Boujee",
+        "artist": "Migos ft. Lil Uzi Vert",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Help Me",
+        "artist": "Real Boston Richey",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Unforgettable",
+        "artist": "French Montana ft. Swae Lee",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Nonstop",
+        "artist": "Drake",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "One of Them Ones",
+        "artist": "Mustard ft. Quavo & Rob49",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Don't Chart",
+        "artist": "Cardi B",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Xanny Family",
+        "artist": "Future",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Dior",
+        "artist": "Pop Smoke",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "RHYNO",
+        "artist": "Travis Scott",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Mr. Pot Scraper",
+        "artist": "BossMan Dlow",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Gass",
+        "artist": "Nemzzz ft. Travis Scott",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "That's It",
+        "artist": "Yung Lean ft. Future & Metro Boomin",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Roll in Peace",
+        "artist": "Kodak Black ft. XXXTentacion",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Bills Paid",
+        "artist": "DJ Khaled ft. Latto & City Girls",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Whatchu Kno About Me",
+        "artist": "GloRilla ft. Sexyy Red",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Digits",
+        "artist": "Young Thug",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Type Shit",
+        "artist": "Future,Metro Boomin,Travis Scott & Playboi Carti",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Ahh Yeah",
+        "artist": "Playboi Carti",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Go Go Go",
+        "artist": "BunnaB (0)",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Count Up",
+        "artist": "Gunna (0)",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Got Dat",
+        "artist": "Pooh Shiesty",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "I Just Came to Pop It",
+        "artist": "Offset",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Fla Flow",
+        "artist": "Denzel Curry",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Blow a Check",
+        "artist": "Zoey Dollaz (0)",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Don Da Da",
+        "artist": "Young Nudy",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Let's Rock",
+        "artist": "Kodak Black & Don Toliver",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Rock N Roll",
+        "artist": "Central Cee",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Wassup Gway",
+        "artist": "Famous Sally & YB",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "IKYFL",
+        "artist": "Tee Grizzley",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Go Shorty",
+        "artist": "Latto ft. Flo Milli",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Cashout",
+        "artist": "SoFaygo",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Soak City",
+        "artist": "310babii,Blueface & Tyga (0)",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Cookin",
+        "artist": "21 Savage",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Left Wrist",
+        "artist": "Bossman Dlow",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Players",
+        "artist": "Coi Leray",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "RCKSTRL!VING",
+        "artist": "HXG ft. Tana & Quavo",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "All There",
+        "artist": "Jeezy ft. Bankroll Fresh",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "GMA",
+        "artist": "JT",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Pound Town",
+        "artist": "Sexyy Red & Tay Keith",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Wakin Up Flex",
+        "artist": "Young Thug",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Bulletproof Ski Mask",
+        "artist": "DWNPLY & Real Dimez",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Pax",
+        "artist": "DWNPLY",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Politik",
+        "artist": "DWNPLY",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Cooties",
+        "artist": "Real Dimez",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Cooties (Remix)",
+        "artist": "Real Dimez ft. Sexyy Red",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Money Don't Lie",
+        "artist": "Real Dimez",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Vibin' With The Dimez",
+        "artist": "Real Dimez",
+        "duration_ms": 0,
+        "trackId": ""
+      }
+    ],
+    "art": "vcrr"
+  },
+  {
+    "id": "leonida-jazz-radio",
+    "name": "Leonida Jazz Radio",
+    "tracks": [
+      {
+        "title": "Sorceress",
+        "artist": "Return to Forever",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Night Crawler",
+        "artist": "Bob James",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "School Days",
+        "artist": "Stanley Clarke",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Time Limit",
+        "artist": "Casiopea",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Overtown Lights",
+        "artist": "Stanley Clarke ft. Yussef Dayes & Robert Glasper",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Águia Não Come Mosca",
+        "artist": "Azymuth",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Blowin' Smoke",
+        "artist": "BADBADNOTGOOD & Randy Brecker",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Crosswind",
+        "artist": "Billy Cobham",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Maputo",
+        "artist": "Bob James & David Sanborn",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Funky Sea,Funky Dew",
+        "artist": "The Brecker Brothers",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Scrunch",
+        "artist": "The Brecker Brothers",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Whatup",
+        "artist": "DOMi & JD Beck",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Modaji",
+        "artist": "Dave Grusin",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Breaking Point",
+        "artist": "David Sanborn",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Valdez in the Country",
+        "artist": "Donny Hathaway",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Mr. Groove",
+        "artist": "Euge Groove",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Silk",
+        "artist": "Fuse One",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Mister Magic",
+        "artist": "Grover Washington Jr.",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Rotation",
+        "artist": "Herb Alpert",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Hotel Alphonso",
+        "artist": "Joe Armon-Jones",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Stro Kyat",
+        "artist": "Kaidi Tatham ft. Stro Elliot",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Tojo",
+        "artist": "Kokoroko",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Power",
+        "artist": "Marcus Miller",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Mystery",
+        "artist": "Miles Davis",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Rye Lane Shuffle",
+        "artist": "Moses Boyd",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "WHIP.wav",
+        "artist": "Moses Yoofee Trio",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Betcha Don't Know",
+        "artist": "Najee",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "On My Way",
+        "artist": "The Kount & Carrtoons",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Thank You Deeply",
+        "artist": "Mystery Tiime (0)",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Humpty Dumpty",
+        "artist": "Placebo",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Always There",
+        "artist": "Ronnie Laws",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Wild Dog",
+        "artist": "Stanley Clarke & George Duke",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Forever More",
+        "artist": "Tom Browne",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Fleer Ultra",
+        "artist": "Thundercat",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Sicily's Box",
+        "artist": "Venna,Yussef Dayes,Marco Bernardis & Rocco Palladino",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Birdland",
+        "artist": "Weather Report",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Friends and Strangers",
+        "artist": "Dave Grusin",
+        "duration_ms": 0,
+        "trackId": ""
+      }
+    ],
+    "art": "leonida_jazz"
+  },
+  {
+    "id": "the-sniper-of-la-perle",
+    "name": "The Sniper of La Perle",
+    "tracks": [
+      {
+        "title": "Kanpe devan'm",
+        "artist": "5Lan ft. TonyMix",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Chokola",
+        "artist": "Alan Cavé",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Ou Paka Gangster",
+        "artist": "Barikad Crew",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Fresh From Head To Toe",
+        "artist": "Billy Blue",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Imma Zoe",
+        "artist": "Black Dada",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Are You Ready",
+        "artist": "Carimi",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Ou Pa Ka Fè Sa",
+        "artist": "DJ Platinum D",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "La Familia",
+        "artist": "Djakout",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Flanm",
+        "artist": "Emeline Michel",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Haiti",
+        "artist": "John Wicks ft. Kodak Black",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Koul Non",
+        "artist": "King Posse",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "300 Blackout",
+        "artist": "Kodak Black",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Haitian Scarface",
+        "artist": "Kodak Black",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Tèt Kale Bobis",
+        "artist": "Kodak Black & Michaël Brun",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Jessica",
+        "artist": "Michaël Brun ft. J Balvin,SAINt JHN,Charly Black & J. Perry",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "6:45",
+        "artist": "Naïka",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Magic Gouyad #6",
+        "artist": "R Dydy",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Tranble",
+        "artist": "Roody Roodboy",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Ville",
+        "artist": "Top Adlerman",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Tu Me Touches",
+        "artist": "T-Vice",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Guantanamera",
+        "artist": "Wyclef Jean ft. Ms. Lauryn Hill,Celia Cruz & Jeni Fujita",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Child Support",
+        "artist": "Zenglen",
+        "duration_ms": 0,
+        "trackId": ""
+      }
+    ],
+    "art": "laperle"
+  },
+  {
+    "id": "the-vault-radio",
+    "name": "The Vault Radio",
+    "tracks": [
+      {
+        "title": "XTC",
+        "artist": "DJ Koze",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Nothing But You (DJ Tennis Remix)",
+        "artist": "Bob Moses",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Simulation (Mano Le Tough Remix)",
+        "artist": "Róisín Murphy",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Chimicalissimo",
+        "artist": "Argoman",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Trippy Yeah",
+        "artist": "Jimi Jules & Black Coffee (0)",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "My Computer",
+        "artist": "Adana Twins ft. Glowal",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Lost Without You",
+        "artist": "Skream & FLETCH",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Rej",
+        "artist": "Âme",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Personal",
+        "artist": "Jaden Thompson & Rampa ft. Nafe Smallz",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "PICK UP THE PHONE",
+        "artist": "PAWSA ft. Nate Dogg",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Armed",
+        "artist": "Pryda",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Return To Bhibo",
+        "artist": "Barry Can't Swim",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "E Samba 2018",
+        "artist": "Junior Jack,Tube & Berger",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Brighter Days (Marco Lys Remix)",
+        "artist": "Cajmere ft. Dajae",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Damn",
+        "artist": "Dom Dolla & Solomun",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Different Side",
+        "artist": "Michael Bibi & KinAhau ft. Audio Bullys",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Don't Play Around",
+        "artist": "Kettama & Chris Stassy",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Yumi",
+        "artist": "Notre Dame",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Ye Ye",
+        "artist": "Daphni",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Baby (Tony Romera Remix)",
+        "artist": "Four Tet",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Simple Times",
+        "artist": "SG Lewis & DJ Seinfeld",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Bismuth",
+        "artist": "Renato Cohen",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "West Coast (Solomun Remix)",
+        "artist": "Lana Del Rey",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "FTH (Pawsa Remix)",
+        "artist": "Real Dimez",
+        "duration_ms": 0,
+        "trackId": ""
+      }
+    ],
+    "art": "thevault"
+  },
+  {
+    "id": "thrillbilly-mud-club-radio",
+    "name": "Thrillbilly Mud Club Radio",
+    "tracks": [
+      {
+        "title": "In The End",
+        "artist": "Linkin Park",
+        "duration_ms": 0,
+        "trackId": ""
+      },
+      {
+        "title": "Freak on a Leash",
+        "artist": "Korn",
+        "duration_ms": 0,
+        "trackId": ""
+      }
+    ],
+    "art": "mudclub"
+  },
+  {
+    "id": "the-wipe",
+    "name": "The Wipe",
+    "tracks": [
+      {
+        "title": "Cintura Ignorante",
+        "artist": "2ZDinizz",
+        "duration_ms": 197000,
+        "trackId": "5gkGWyvNHFpXYCWDz7I1Xp"
+      }
+    ],
+    "art": "the_wipe"
+  },
+  {
+    "id": "wktt",
+    "name": "WKTT",
+    "tracks": [],
+    "art": "wktt"
+  }
+]
