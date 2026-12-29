@@ -25,7 +25,6 @@ import javax.crypto.Cipher
 import javax.crypto.KeyGenerator
 import javax.crypto.SecretKey
 import javax.crypto.spec.GCMParameterSpec
-import javax.net.ssl.HttpsURLConnection
 
 private const val CLIENT = "b39daab35c5f4ba093117d1838a5207b"
 private const val LOOPBACK = "127.0.0.1"
@@ -61,29 +60,6 @@ private class Vault(app: Application) {
         cipher.init(Cipher.DECRYPT_MODE,key(),GCMParameterSpec(128,bytes,0,12))
         return String(cipher.doFinal(bytes,12,bytes.size-12),Charsets.UTF_8)
     }
-}
-
-private fun request(path:String, bearer:String?=null, form:Map<String,String>?=null):JSONObject {
-    val conn = URL(path).openConnection() as HttpsURLConnection
-    try {
-        conn.instanceFollowRedirects=false
-        conn.connectTimeout=10000
-        conn.readTimeout=12000
-        if (bearer!=null) conn.setRequestProperty("Authorization","Bearer $bearer")
-        if (form!=null) {
-            conn.doOutput=true
-            conn.setRequestProperty("Content-Type","application/x-www-form-urlencoded")
-            conn.outputStream.use { it.write(params(form).toByteArray()) }
-        }
-        when(val status=conn.responseCode) {
-            200 -> return JSONObject(conn.inputStream.bufferedReader().use { it.readText() })
-            204 -> return JSONObject()
-            400,401 -> throw Problem("Autorização inválida ou expirada. Desconecte e entre novamente.")
-            403 -> throw Problem("Acesso negado. Confira a conta autorizada no painel do Spotify.")
-            429 -> throw Problem("Limite do Spotify atingido. Aguarde antes de atualizar.", conn.getHeaderFieldInt("Retry-After",30).coerceAtLeast(1))
-            else -> throw Problem("Spotify respondeu com HTTP $status. Tente novamente.")
-        }
-    } finally { conn.disconnect() }
 }
 
 private suspend fun ServerSocket.receiveCode(state:String):String {
@@ -153,7 +129,30 @@ class SpotifyModel(app:Application): AndroidViewModel(app) {
         return Device(id, d.optString("name"), d.optString("type"))
     }
     private data class PlaybackSnapshot(val status: String, val device: Device?)
+    internal val transport = SpotifyTransport(app.prefs)
     private val vault=Vault(app)
+
+    private fun request(path:String, bearer:String?=null, form:Map<String,String>?=null):JSONObject {
+        val conn = transport.open(path)
+        try {
+            if (bearer!=null) conn.setRequestProperty("Authorization","Bearer $bearer")
+            if (form!=null) {
+                conn.doOutput=true
+                conn.setRequestProperty("Content-Type","application/x-www-form-urlencoded")
+                conn.outputStream.use { it.write(params(form).toByteArray()) }
+            }
+            when(val status=conn.responseCode) {
+                200 -> return JSONObject(conn.inputStream.bufferedReader().use { it.readText() })
+                204 -> return JSONObject()
+                400,401 -> throw Problem("Autorização inválida ou expirada. Desconecte e entre novamente.")
+                403 -> throw Problem("Acesso negado. Confira a conta autorizada no painel do Spotify.")
+                429 -> throw Problem("Limite do Spotify atingido. Aguarde antes de atualizar.", conn.getHeaderFieldInt("Retry-After",30).coerceAtLeast(1))
+                else -> throw Problem("Spotify respondeu com HTTP $status. Tente novamente.")
+            }
+        } finally { conn.disconnect() }
+    }
+
+
     private var job:Job?=null
     var connected by mutableStateOf(vault.exists())
         private set
@@ -326,12 +325,9 @@ class SpotifyModel(app:Application): AndroidViewModel(app) {
         }
         Log.d("[body] - ViceWaveSelector", body.toString())
 
-        val connection = URL(uri)
-            .openConnection() as HttpsURLConnection
+        val connection = transport.open(uri)
 
         try {
-            connection.connectTimeout = 10000
-            connection.readTimeout = 12000
             connection.requestMethod = "PUT"
             connection.setRequestProperty(
                 "Authorization", "Bearer $accessToken"
@@ -362,11 +358,8 @@ class SpotifyModel(app:Application): AndroidViewModel(app) {
             val target = initial.slot.positionMs + (SystemClock.elapsedRealtime() - initial.sampledAt)
             if (target <= 0 || target + 2000 >= duration) return@withContext false
             val query = params(mapOf("device_id" to device, "position_ms" to target.toString()))
-            val connection = URL("https://api.spotify.com/v1/me/player/seek?$query")
-                .openConnection() as HttpsURLConnection
+            val connection = transport.open("https://api.spotify.com/v1/me/player/seek?$query")
             try {
-                connection.connectTimeout = 10000
-                connection.readTimeout = 12000
                 connection.requestMethod = "PUT"
                 connection.setRequestProperty("Authorization", "Bearer $bearer")
                 connection.setFixedLengthStreamingMode(0)

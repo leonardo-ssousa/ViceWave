@@ -1,0 +1,46 @@
+{
+  "log": { "level": "info", "timestamp": true },
+  "dns": {
+    "servers": [
+      {
+        "type": "https",
+        "tag": "mobile-dns",
+        "server": "1.1.1.1",
+        "tls": { "enabled": true, "server_name": "cloudflare-dns.com" },
+        "network_strategy": "default",
+        "network_type": ["cellular"]
+      }
+    ]
+  },
+  "inbounds": [
+    {
+      "type": "http",
+      "tag": "vicewave",
+      "listen": "0.0.0.0",
+      "listen_port": 17890
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "direct",
+      "tag": "mobile",
+      "network_strategy": "default",
+      "network_type": ["cellular"],
+      "domain_resolver": "mobile-dns"
+    }
+  ],
+  "route": {
+    "auto_detect_interface": true,
+    "rules": [
+      {
+        "inbound": ["vicewave"],
+        "source_ip_cidr": ["10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16", "169.254.0.0/16"],
+        "domain": ["api.spotify.com", "accounts.spotify.com"],
+        "port": [443],
+        "action": "route",
+        "outbound": "mobile"
+      },
+      { "action": "reject" }
+    ]
+  }
+}

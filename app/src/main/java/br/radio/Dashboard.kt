@@ -21,6 +21,9 @@ import androidx.compose.ui.unit.*
 import java.text.SimpleDateFormat
 import java.util.*
 import kotlin.random.Random
+import kotlinx.coroutines.launch
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.ui.text.input.KeyboardType
 
 internal object RadioLog {
     private val main = Handler(Looper.getMainLooper())
@@ -44,7 +47,9 @@ private val corners = RoundedCornerShape(24.dp)
 @Composable
 internal fun Dashboard(activity: MainActivity, model: SpotifyModel) {
     var logs by rememberSaveable { mutableStateOf(false) }
-    BackHandler(logs) { logs = false }
+    var proxy by rememberSaveable { mutableStateOf(false) }
+    var enabled by remember { mutableStateOf(model.transport.enabled) }
+    BackHandler(logs || proxy) { logs = false; proxy = false }
     MaterialTheme(colorScheme = darkColorScheme(primary = mint, onPrimary = night,
         surface = panel, onSurface = Color.White, outline = Color(0xff424966))) {
         Box(Modifier.fillMaxSize().background(Brush.linearGradient(listOf(Color(0xff171934), night)))
@@ -55,12 +60,22 @@ internal fun Dashboard(activity: MainActivity, model: SpotifyModel) {
                     Text("Vice", color = Color.White, fontSize = 30.sp, fontWeight = FontWeight.Black)
                     Text("Wave", color = mint, fontSize = 30.sp, fontWeight = FontWeight.Black)
                     Spacer(Modifier.weight(1f))
-                    OutlinedButton(onClick = { logs = !logs }) {
-                        Text(if (logs) "←  Voltar" else "Logs", color = Color.White)
+                    if (logs || proxy) {
+                        OutlinedButton(onClick = { logs = false; proxy = false }) {
+                            Text("←  Voltar", color = Color.White)
+                        }
+                    } else {
+                        TextButton(onClick = { proxy = true }) {
+                            Text(if (enabled) "Proxy • ON" else "Proxy", color = if (enabled) mint else muted)
+                        }
+                        OutlinedButton(onClick = { logs = true }) { Text("Logs", color = Color.White) }
                     }
                 }
                 Spacer(Modifier.height(20.dp))
-                if (logs) LogScreen() else BoxWithConstraints(Modifier.weight(1f)) {
+                if (proxy) ProxyScreen(model.transport) {
+                    enabled = model.transport.enabled
+                    proxy = false
+                } else if (logs) LogScreen() else BoxWithConstraints(Modifier.weight(1f)) {
                     val wide = maxWidth >= 780.dp
                     val content = Modifier.fillMaxSize().verticalScroll(rememberScrollState())
                     if (wide) {
@@ -227,5 +242,75 @@ private fun Skyline() {
                 Offset(x,y), Offset(x+w*.09f*random.nextFloat(), y), h*.004f)
         }
         drawRect(Brush.verticalGradient(listOf(Color.Transparent,night), h*.45f, h*.95f))
+    }
+}
+
+@Composable
+private fun ProxyScreen(transport: SpotifyTransport, onSaved: () -> Unit) {
+    var host by rememberSaveable { mutableStateOf(transport.address) }
+    var enabled by rememberSaveable { mutableStateOf(transport.enabled) }
+    var testing by remember { mutableStateOf(false) }
+    var result by remember { mutableStateOf("") }
+    val scope = rememberCoroutineScope()
+    var probe by remember { mutableStateOf<kotlinx.coroutines.Job?>(null) }
+    val valid = SpotifyTransport.validAddress(host)
+    Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()),
+        horizontalAlignment = Alignment.CenterHorizontally) {
+        Surface(shape = corners, modifier = Modifier.widthIn(max = 620.dp).fillMaxWidth()) {
+            Column(Modifier.padding(22.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text("Proxy do Spotify", Modifier.weight(1f), fontSize = 22.sp, fontWeight = FontWeight.Bold)
+                    Switch(enabled, { enabled = it }, enabled = !testing)
+                }
+                Text("Use o IP do iPhone na rede do CarPlay. A porta do perfil ViceWave é ${SpotifyTransport.PORT}.",
+                    color = muted)
+                OutlinedTextField(host, {
+                    host = it.trim()
+                    result = ""
+                }, label = { Text("Endereço IPv4 do iPhone") }, modifier = Modifier.fillMaxWidth(),
+                    singleLine = true, enabled = !testing && probe == null, isError = host.isNotEmpty() && !valid,
+                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Uri))
+                if (host.isNotEmpty() && !valid) Text("Informe um IP local, sem porta.", color = MaterialTheme.colorScheme.error)
+                OutlinedButton(enabled = !testing, onClick = {
+                    if (probe != null) {
+                        probe?.cancel()
+                        result = ""
+                    } else {
+                        probe = scope.launch {
+                            try {
+                                val source = localProbe { url ->
+                                    result = "Abra no Safari em até 90 segundos\n$url"
+                                }
+                                host = source
+                                result = "Conexão recebida de $source. Confira o IP e toque em Testar."
+                                RadioLog.add(result)
+                            } catch (e: java.io.IOException) {
+                                result = "Teste inverso · ${e.message}"
+                                RadioLog.add(result)
+                            } finally { probe = null }
+                        }
+                    }
+                }) { Text(if (probe == null) "Teste inverso" else "Cancelar teste inverso") }
+                if (probe == null && result.isEmpty()) Text("O primeiro login abre o navegador e precisa de internet na central. Faça isso antes de conectar o CarPlay.", color = muted)
+                if (result.isNotEmpty()) Text(result, color = Color.White)
+                Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                    OutlinedButton(enabled = valid && !testing && probe == null, onClick = {
+                        testing = true
+                        result = ""
+                        scope.launch {
+                            try {
+                                result = transport.test(host)
+                                RadioLog.add("Proxy · $result")
+                            } finally { testing = false }
+                        }
+                    }) { Text(if (testing) "Testando…" else "Testar") }
+                    Button(enabled = !testing && probe == null && (!enabled || valid), onClick = {
+                        transport.save(if (valid) host else transport.address, enabled)
+                        RadioLog.add(if (enabled) "Proxy do Spotify ativado" else "Proxy do Spotify desativado")
+                        onSaved()
+                    }) { Text("Salvar") }
+                }
+            }
+        }
     }
 }
