@@ -172,7 +172,8 @@ class Selector : ComponentActivity() {
         val spotify = androidx.lifecycle.ViewModelProvider(this)[SpotifyModel::class.java]
         val catalog = Catalog.preload(this)
         setContent {
-            val stations by produceState(initialValue = Catalog.ready) {
+            val stations by produceState(initialValue = emptyList<Station>()) {
+                if (!AppRemoteRadio.enabled) ensureLocalDurations()
                 value = catalog.await()
             }
             if (stations.isEmpty()) return@setContent
@@ -182,9 +183,13 @@ class Selector : ComponentActivity() {
             val scope = rememberCoroutineScope()
             val index = pager.currentPage.mod(stations.size)
             val current=stations[index]
-            val timing = SpotifyModel.timing?.takeIf { it.station === current }
-            fun currentSlot() = timing?.at(android.os.SystemClock.elapsedRealtime()) ?: current.schedule.at()
-            val live by key(index, timing) {
+            val remote = AppRemoteRadio.enabled
+            val offline = !remote && remember { localCount > 0 }
+            val local = remember(current, offline) { if (offline) LocalProgram(this@Selector, current) else null }
+            val schedule = local?.schedule ?: current.schedule
+            val timing = SpotifyModel.timing?.takeIf { !offline && it.station === current }
+            fun currentSlot() = timing?.at(android.os.SystemClock.elapsedRealtime()) ?: schedule.at()
+            val live by key(index, timing, schedule) {
                 produceState(currentSlot()) {
                     while (true) {
                         val slot = currentSlot() ?: break
@@ -194,7 +199,7 @@ class Selector : ComponentActivity() {
                     }
                 }
             }
-            val playing = LocalRadio.current?.takeIf { it.first == index }?.second
+            val playing = LocalRadio.current?.takeIf { offline && it.first == index }?.second
             var preview by remember(index, playing, live?.index) { mutableStateOf<Int?>(null) }
             LaunchedEffect(preview) {
                 if (preview != null) {
@@ -202,7 +207,7 @@ class Selector : ComponentActivity() {
                     preview = null
                 }
             }
-            val available = current.schedule.eligible
+            val available = schedule.eligible
             val song = preview ?: playing ?: live?.index ?: 0
             fun browse(step: Int) {
                 if (available.isEmpty()) return
@@ -216,10 +221,14 @@ class Selector : ComponentActivity() {
             var closing by remember { mutableStateOf(false) }
             fun selectStation(n: Int) {
                 val changed = !prefs.getBoolean("on",false) || prefs.getInt("last",-1) != n
-                tune(n,true)
+                if (!remote) tune(n,true)
                 prefs.edit().putBoolean("on",true).putInt("last",n).apply()
 
-                spotify.followStation(stations[n], changed)
+                when {
+                    remote -> AppRemoteRadio.tune(stations[n])
+                    offline -> SpotifyModel.stopFollowing()
+                    else -> spotify.followStation(stations[n], changed)
+                }
             }
             val latestSelect by rememberUpdatedState(::selectStation)
             // Opening the selector must not turn a previously disabled radio back on.
@@ -248,6 +257,7 @@ class Selector : ComponentActivity() {
                 }
                 if (selection == false) {
                     SpotifyModel.stopFollowing()
+                    if (remote) AppRemoteRadio.stop()
                     tune(index,false)
                     prefs.edit().putBoolean("on",false).putInt("last",index).apply()
                 }
@@ -353,7 +363,7 @@ class Selector : ComponentActivity() {
                         }
                         Text(current.name.uppercase(),Modifier.appear(.23f),color=Color.White,fontWeight=FontWeight.Black,fontSize=23.sp)
                         val tracks=current.tracks
-                        val problem=LocalRadio.issue?.takeIf { it.first==index }?.second
+                        val problem=LocalRadio.issue?.takeIf { offline && it.first==index }?.second
                         if(problem!=null) Text(problem,color=Color.White)
                         if(live != null || playing != null) {
                             Row(Modifier.appear(.35f),verticalAlignment=Alignment.CenterVertically) {
@@ -364,11 +374,11 @@ class Selector : ComponentActivity() {
                                         fontWeight = FontWeight.Bold,
                                         style = LocalTextStyle.current.copy(shadow = Shadow(
                                             Color.Black, androidx.compose.ui.geometry.Offset(0f, 1f), 2.5f)))
-                                    val duration = current.durationsMs[song]
+                                    val duration = (local?.durations ?: current.durationsMs)[song]
                                     val suffix = if (duration > 0) " · ${radioTime(duration)}" else ""
                                     val label = when {
                                         preview != null -> "FAIXA ${available.indexOf(song)+1} / ${available.size}$suffix"
-                                        playing != null -> "ÁUDIO LOCAL$suffix"
+                                        offline -> live?.let { "LOCAL · ${radioTime(it.positionMs)} / ${radioTime(it.durationMs)}" }.orEmpty()
                                         SpotifyModel.loadingStation === current -> "carregando...."
                                         else -> live?.let { "${radioTime(it.positionMs)} / ${radioTime(it.durationMs)}" }.orEmpty()
                                     }
@@ -376,7 +386,7 @@ class Selector : ComponentActivity() {
                                 }
                                 Text("›",Modifier.clickable { browse(1) }.padding(horizontal=25.dp,vertical=14.dp),Color.White,24.sp)
                             }
-                        } else Text("Sem faixas com trackId",Modifier.appear(.35f),color=Color.LightGray)
+                        } else if (problem == null) Text(if (offline) "Nenhuma faixa local nesta estação" else "Sem faixas com trackId",Modifier.appear(.35f),color=Color.LightGray)
                     }
                 }
             }

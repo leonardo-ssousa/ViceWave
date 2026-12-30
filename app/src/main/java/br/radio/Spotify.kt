@@ -26,7 +26,7 @@ import javax.crypto.KeyGenerator
 import javax.crypto.SecretKey
 import javax.crypto.spec.GCMParameterSpec
 
-private const val CLIENT = "b39daab35c5f4ba093117d1838a5207b"
+internal const val CLIENT = "b39daab35c5f4ba093117d1838a5207b"
 private const val LOOPBACK = "127.0.0.1"
 private const val ALIAS = "vicewave.spotify"
 private class Problem(val reason: String, val retrySeconds: Int = 0): Exception()

@@ -5,3 +5,12 @@ build/
 local.properties
 *.jks
 *.keystore
+
+# Biblioteca e arquivos pessoais desta máquina
+/Musicas/
+/Backup-ViceWave/
+/Book1.xlsx
+/onlyUrl.txt
+/ViceWave-YouTube.txt
+/ViceWave-musicas.txt
+/ViceWave-sem-repeticoes.txt

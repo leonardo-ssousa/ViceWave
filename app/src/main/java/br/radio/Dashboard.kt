@@ -46,6 +46,7 @@ private val corners = RoundedCornerShape(24.dp)
 
 @Composable
 internal fun Dashboard(activity: MainActivity, model: SpotifyModel) {
+    var count by remember { mutableIntStateOf(activity.localCount) }
     var logs by rememberSaveable { mutableStateOf(false) }
     var proxy by rememberSaveable { mutableStateOf(false) }
     var enabled by remember { mutableStateOf(model.transport.enabled) }
@@ -80,13 +81,13 @@ internal fun Dashboard(activity: MainActivity, model: SpotifyModel) {
                     val content = Modifier.fillMaxSize().verticalScroll(rememberScrollState())
                     if (wide) {
                         Row(content, horizontalArrangement = Arrangement.spacedBy(22.dp)) {
-                            Hero(activity, model, Modifier.weight(1.12f).height(this@BoxWithConstraints.maxHeight.coerceIn(394.dp, 436.dp)))
-                            Controls(activity, model, Modifier.weight(1f))
+                            Hero(activity, AppRemoteRadio.enabled || model.connected || count > 0, Modifier.weight(1.12f).height(this@BoxWithConstraints.maxHeight.coerceIn(394.dp, 436.dp)))
+                            Controls(activity, model, count, { count = it }, Modifier.weight(1f))
                         }
                     } else {
                         Column(content, verticalArrangement = Arrangement.spacedBy(18.dp)) {
-                            Hero(activity, model, Modifier.fillMaxWidth().height(270.dp))
-                            Controls(activity, model, Modifier.fillMaxWidth())
+                            Hero(activity, AppRemoteRadio.enabled || model.connected || count > 0, Modifier.fillMaxWidth().height(270.dp))
+                            Controls(activity, model, count, { count = it }, Modifier.fillMaxWidth())
                         }
                     }
                 }
@@ -96,21 +97,21 @@ internal fun Dashboard(activity: MainActivity, model: SpotifyModel) {
 }
 
 @Composable
-private fun Hero(activity: MainActivity, model: SpotifyModel, modifier: Modifier) {
+private fun Hero(activity: MainActivity, ready: Boolean, modifier: Modifier) {
     Surface(modifier, shape = corners) {
         Box {
             Skyline()
             Column(Modifier.align(Alignment.BottomStart).padding(26.dp),
                 verticalArrangement = Arrangement.spacedBy(14.dp)) {
-                Text(if (model.connected) "Estações de rádio" else "Sua rádio no Spotify",
+                Text(if (ready) "Estações de rádio" else "Sua rádio no Spotify",
                     fontSize = 30.sp, lineHeight = 34.sp, fontWeight = FontWeight.Bold)
-                if (model.connected) {
+                if (ready) {
                     Button(onClick = { activity.startActivity(Intent(activity, Selector::class.java)
                         .addFlags(Intent.FLAG_ACTIVITY_NO_ANIMATION)) }, Modifier.heightIn(min = 52.dp)) {
                         Text("Abrir seletor    →", fontSize = 16.sp, fontWeight = FontWeight.Bold)
                     }
                 } else {
-                    Text("Conecte sua conta para escolher uma estação.", color = muted)
+                    Text("Escolha uma pasta de músicas ou conecte o Spotify.", color = muted)
                 }
             }
         }
@@ -118,8 +119,40 @@ private fun Hero(activity: MainActivity, model: SpotifyModel, modifier: Modifier
 }
 
 @Composable
-private fun Controls(activity: MainActivity, model: SpotifyModel, modifier: Modifier) {
+private fun Controls(activity: MainActivity, model: SpotifyModel, count: Int, onCount: (Int) -> Unit, modifier: Modifier) {
     Column(modifier, verticalArrangement = Arrangement.spacedBy(18.dp)) {
+        Surface(shape = corners) {
+            Column(Modifier.fillMaxWidth().padding(22.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                Text("Spotify neste Android", fontSize = 22.sp, fontWeight = FontWeight.Bold)
+                Text(AppRemoteRadio.status, color = muted)
+                val active = AppRemoteRadio.enabled
+                Button(onClick = {
+                    if (active || AppRemoteRadio.connecting) AppRemoteRadio.disconnect()
+                    else AppRemoteRadio.connect(activity)
+                }, enabled = !model.busy) {
+                    Text(when {
+                        active -> "Desativar App Remote"
+                        AppRemoteRadio.connecting -> "Cancelar"
+                        else -> "Conectar App Remote"
+                    })
+                }
+                if (active) {
+                    Text("O App Remote tem prioridade sobre a pasta offline e o Spotify Connect.", color = muted)
+                    val scope = rememberCoroutineScope()
+                    OutlinedButton(onClick = {
+                        scope.launch {
+                            val channels = Catalog.preload(activity).await()
+                            val n = channels.indexOfFirst { it.name == "The Wipe" }
+                            if (n >= 0) {
+                                activity.prefs.edit().putInt("last", n).putBoolean("on", true).apply()
+                                AppRemoteRadio.tune(channels[n])
+                            }
+                        }
+                    }) { Text("Testar The Wipe") }
+                }
+            }
+        }
+        if (!AppRemoteRadio.enabled && !AppRemoteRadio.connecting) {
         Surface(shape = corners) {
             Column(Modifier.fillMaxWidth().padding(22.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
@@ -151,17 +184,25 @@ private fun Controls(activity: MainActivity, model: SpotifyModel, modifier: Modi
                 }
             }
         }
-        if (model.connected || Build.VERSION.SDK_INT >= 31) Surface(shape = corners) {
+        Surface(shape = corners) {
+            Column(Modifier.fillMaxWidth().padding(22.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                Text("Pasta offline", fontSize = 22.sp, fontWeight = FontWeight.Bold)
+                LibraryPanel(activity, count, onCount)
+            }
+        }
+        }
+        val ready = AppRemoteRadio.enabled || model.connected || count > 0
+        if (ready || Build.VERSION.SDK_INT >= 31) Surface(shape = corners) {
             Column(Modifier.fillMaxWidth().padding(22.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
                 Text("Seletor", fontSize = 22.sp, fontWeight = FontWeight.Bold)
-                if (model.connected) {
+                if (ready) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Text("Botão flutuante", Modifier.weight(1f))
                         Switch(Bubble.running.value, onCheckedChange = activity::toggleBubble)
                     }
                 }
                 if (Build.VERSION.SDK_INT >= 31) {
-                    if (model.connected) HorizontalDivider(color = Color(0xff343953))
+                    if (ready) HorizontalDivider(color = Color(0xff343953))
                     var strength by remember { mutableIntStateOf(activity.blurPercent) }
                     Row {
                         Text("Desfoque do fundo", Modifier.weight(1f))

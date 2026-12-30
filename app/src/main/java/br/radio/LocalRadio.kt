@@ -26,6 +26,44 @@ private fun normalized(value:String) = Normalizer.normalize(value,Normalizer.For
     .replace(marks,"").lowercase(Locale.ROOT).replace(punctuation," ").trim()
 private fun Pair<String,String>.key() = normalized(second)+"|"+normalized(first)
 
+internal val Context.localCount get() = JSONObject(prefs.getString(INDEX,"{}")!!).length()
+private const val LENGTHS = "localDurations"
+
+// Read once per folder update, including libraries linked before durations were stored.
+private suspend fun Context.measureFiles(files: JSONObject): JSONObject = withContext(Dispatchers.IO) {
+    val lengths = JSONObject()
+    for (key in files.keys()) {
+        ensureActive()
+        val ms = runCatching {
+            val reader = MediaMetadataRetriever()
+            try {
+                reader.setDataSource(this@measureFiles, Uri.parse(files.getString(key)))
+                reader.extractMetadata(MediaMetadataRetriever.METADATA_KEY_DURATION)?.toIntOrNull()
+            } finally { reader.release() }
+        }.getOrNull()
+        if (ms != null && ms > 0) lengths.put(key, ms)
+    }
+    lengths
+}
+
+internal suspend fun Context.ensureLocalDurations() {
+    val raw = prefs.getString(INDEX, null) ?: return
+    if (prefs.contains(LENGTHS)) return
+    val lengths = measureFiles(JSONObject(raw))
+    if (prefs.getString(INDEX, null) == raw && !prefs.contains(LENGTHS))
+        prefs.edit().putString(LENGTHS, lengths.toString()).apply()
+}
+
+internal class LocalProgram(context: Context, station: Station) {
+    private val files = JSONObject(context.prefs.getString(INDEX, "{}")!!)
+    private val lengths = JSONObject(context.prefs.getString(LENGTHS, "{}")!!)
+    val uris = station.tracks.map { files.optString(it.key()).takeIf { uri -> uri.startsWith("content://") }.orEmpty() }
+    val durations = station.tracks.mapIndexed { i, track ->
+        lengths.optInt(track.key(), station.durationsMs[i])
+    }
+    val schedule = RadioSchedule(station.art, station.tracks, durations, uris)
+}
+
 private const val TREE = "localFolder"
 private const val INDEX = "localFiles"
 private const val READ = Intent.FLAG_GRANT_READ_URI_PERMISSION
@@ -78,10 +116,10 @@ private fun Context.releaseFolder(uri:Uri) {
 }
 
 @Composable
-internal fun LibraryPanel(context:Context) {
+internal fun LibraryPanel(context:Context, count:Int, onCount:(Int)->Unit) {
     val scope=rememberCoroutineScope()
     var busy by remember { mutableStateOf(false) }
-    var count by remember { mutableIntStateOf(JSONObject(context.prefs.getString(INDEX,"{}")!!).length()) }
+
     var message by remember { mutableStateOf("") }
     val picker=rememberLauncherForActivityResult(ActivityResultContracts.OpenDocumentTree()) { uri ->
         if(uri==null) return@rememberLauncherForActivityResult
@@ -97,10 +135,12 @@ internal fun LibraryPanel(context:Context) {
                     if(uri!=old) context.releaseFolder(uri)
                     message="Nenhuma correspondência. Use Artista - Título.mp3 ou preencha as tags."
                 } else {
+                    val lengths = context.measureFiles(files)
                     context.stopService(Intent(context,LocalRadio::class.java))
-                    context.prefs.edit().putString(TREE,uri.toString()).putString(INDEX,files.toString()).apply()
+                    context.prefs.edit().putString(TREE,uri.toString()).putString(INDEX,files.toString()).putString(LENGTHS,lengths.toString()).apply()
                     if(old!=null && old!=uri) context.releaseFolder(old)
-                    count=files.length()
+                    SpotifyModel.stopFollowing()
+                    onCount(files.length())
                     message=""
                 }
             } catch (e:Exception) {
@@ -119,13 +159,13 @@ internal fun LibraryPanel(context:Context) {
         if(count>0) TextButton(enabled=!busy,onClick={
             context.stopService(Intent(context,LocalRadio::class.java))
             context.prefs.getString(TREE,null)?.let { context.releaseFolder(Uri.parse(it)) }
-            context.prefs.edit().remove(TREE).remove(INDEX).apply()
-            count=0
+            context.prefs.edit().remove(TREE).remove(INDEX).remove(LENGTHS).apply()
+            onCount(0)
             message=""
         }) { Text("Desvincular",color=Color.White) }
     }
     if(message.isNotEmpty()) Text(message,color=Color.White)
-    Text("Áudio local no Android • Spotify somente para consulta",color=Color.LightGray)
+    Text(if(count>0) "Modo offline ativo. Desvincule a pasta para voltar ao Spotify." else "Use arquivos de áudio da central ou do pendrive.", color=Color.LightGray)
 }
 
 internal fun Context.tune(index:Int, enabled:Boolean) {
@@ -144,12 +184,14 @@ class LocalRadio:MediaSessionService() {
     private lateinit var session:MediaSession
     private lateinit var player:ExoPlayer
     private var station=-1
+    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main)
+    private var broadcast: Job? = null
     override fun onCreate() {
         super.onCreate()
         player=ExoPlayer.Builder(this).build().apply {
             setAudioAttributes(AudioAttributes.DEFAULT,true)
             setHandleAudioBecomingNoisy(true)
-            repeatMode=Player.REPEAT_MODE_ALL
+
             addListener(object:Player.Listener {
                 override fun onMediaItemTransition(item:MediaItem?,reason:Int) {
                     current=item?.mediaId?.toIntOrNull()?.let { station to it }
@@ -166,32 +208,47 @@ class LocalRadio:MediaSessionService() {
     override fun onStartCommand(intent:Intent?,flags:Int,startId:Int):Int {
         if(intent?.hasExtra("station")!=true) return super.onStartCommand(intent,flags,startId)
         val index=intent.getIntExtra("station",-1)
-        if(index==station && player.mediaItemCount>0) {
-            player.play()
+        val channel = Catalog.ready.getOrNull(index) ?: run {
+            stopSelf()
             return START_NOT_STICKY
         }
-        station=index
-        val files=JSONObject(prefs.getString(INDEX,"{}")!!)
-        val queue=Catalog.ready.getOrNull(index)?.tracks.orEmpty().mapIndexedNotNull { i,track ->
-            val uri=files.optString(track.key())
-            if(!uri.startsWith("content://")) return@mapIndexedNotNull null
-            MediaItem.Builder().setUri(uri).setMediaId(i.toString())
-                .setMediaMetadata(MediaMetadata.Builder().setTitle(track.first).setArtist(track.second).build()).build()
-        }.shuffled()
-        player.stop()
-        player.clearMediaItems()
-        if(queue.isEmpty()) {
-            issue=index to "Nenhuma faixa local nesta estação"
+        val program = LocalProgram(this, channel)
+        broadcast?.cancel()
+        station = index
+        if (program.schedule.eligible.isEmpty()) {
+            player.stop()
+            player.clearMediaItems()
+            issue = index to "Nenhuma faixa local nesta estação"
             stopSelf()
-        } else {
-            issue=null
-            player.setMediaItems(queue)
-            player.prepare()
-            player.play()
+            return START_NOT_STICKY
+        }
+        issue = null
+        broadcast = scope.launch {
+            var loaded = -1
+            var lastPosition = -1
+            while (isActive) {
+                val slot = program.schedule.at() ?: break
+                val i = slot.index
+                if (loaded != i || slot.positionMs < lastPosition) {
+                    val track = channel.tracks[i]
+                    val item = MediaItem.Builder().setUri(program.uris[i]).setMediaId(i.toString())
+                        .setMediaMetadata(MediaMetadata.Builder().setTitle(track.first).setArtist(track.second).build()).build()
+                    player.setMediaItem(item, slot.positionMs.toLong())
+                    player.prepare()
+                    if (loaded == -1) player.play()
+                    loaded = i
+                } else if (player.isPlaying && kotlin.math.abs(player.currentPosition - slot.positionMs) > 1000) {
+                    // Recover from a pause, buffering or an audio-focus interruption.
+                    player.seekTo(slot.positionMs.toLong())
+                }
+                lastPosition = slot.positionMs
+                delay(minOf(1000, slot.durationMs - slot.positionMs).toLong())
+            }
         }
         return START_NOT_STICKY
     }
     override fun onDestroy() {
+        scope.cancel()
         current=null
         player.release()
         session.release()
